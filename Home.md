@@ -3,11 +3,12 @@
 Ziel dieses Projektes ist das Lesen, Schreiben und Visualisieren von Daten einer Kontrollierten Wohnraumlüftung (KWL) der Firmen Helios und Vallox im Browser, sowie die Einstellung und Schaltung von Parametern. Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unterstützten Geräte weder eine App noch eine Browseranbindung.
 
 Das Projekt besteht aus 2 Teilen - einer Erweiterung für SmartHomeNG zur Datenanbindung („Plugin“), und einer Erweiterung für die smartVISU zur Darstellung im Browserfenster („Widget“).
+
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
 Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Installation und Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
-# 2. Für welche KWL-Typen kann ich diese Software benutzen?
+# 2. Unterstützte KWL-Typen
 
 Zur Zeit werden folgende Anlagen unterstützt:
 -	Helios EC x00 Pro („altes“ Modell vor 2014)
@@ -19,7 +20,9 @@ Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstütz
 
 Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache - ModBus TCP). Es gibt aber immer wieder Bestrebungen, ein extra Plugin für diese zu programmieren.
 
-# 3. Wie funktioniert diese Software? (vereinfachte Darstellung)
+# 3. Wie funktioniert das?
+
+(vereinfachte Darstellung)
 
 Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“ (meist im Klemmkasten direkt an der Anlage). Durch die Simulation einer weiteren Fernbedienung im Plugin werden nun über RS485 mittels vordefinierter Befehle Daten angefordert und gesendet.
 Die Daten werden SmartHomeNG in sogenannten „Items“ gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
