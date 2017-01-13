@@ -11,7 +11,7 @@ Das Projekt besteht aus 2 Teilen:
 
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
-Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Installation und Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
+Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
 # Wie funktioniert das?
 
