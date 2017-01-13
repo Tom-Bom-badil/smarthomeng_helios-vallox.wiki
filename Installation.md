@@ -17,19 +17,23 @@ sudo apt-get update
 sudo apt-get upgrade
 Nun muss noch die Unterstützung für serielle Schnittstellen installiert werden:
 sudo apt-get install python-serial
-5.3 Installation
+
+## Installation
 Das Unterverzeichnis „smarthome“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien unter /usr/local/smarthome kopiert werden (oder halt dort, wo SmartHomeNG alternativ installiert wurde).
 Abschließend sind noch einige Einträge in drei Konfigurationsdateien vorzunehmen.
-5.4 /usr/local/smarthome/etc/plugin.conf
+
+## /usr/local/smarthome/etc/plugin.conf
+
 [helios]
     class_name = helios
     class_path = plugins.helios
     tty = /dev/ttyUSB0               # put your serial port here (usually /dev/ttyUSB0 or /dev/ttyAMA0)
-    cycle = 60                               # update interval in seconds; ex-default: 300
+    cycle = 60                       # update interval in seconds; ex-default: 300
 
 Bitte den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen. Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /devttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein.
 
-5.5 /usr/local/smarthome/etc/logic.conf
+## /usr/local/smarthome/etc/logic.conf
+
 [fanspeed_uzsu_logic]
     filename = helios_logics.py
     watch_item = ventilation.fanspeed.fanspeed_uzsu
@@ -37,27 +41,33 @@ Bitte den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle an
     filename = helios_logics.py	
     watch_item = ventilation.booster_mode.logics.switch
 
-5.6 /usr/local/smarthome/items/helios.conf
+## /usr/local/smarthome/items/helios.conf
 
 Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu Deinem Haus und Deiner Anlage. Hierzu die Datei öffnen und folgende Werte bearbeiten:
 
-[[my_houses_volume]] 	Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)
-[[aNE]]			Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)
-[[preheating_power]]	Stromverbrauch des Vor-/Nachheizregisters ( Handbuch)
-[[max_airflow]]		Wie hoch ist der maximale Volumenstrom Deiner KWL? ( Handbuch)
-[[fanspeed_levels]]	Wieviele Stufen hat die KWL (meist von 1…8, also 8) ( Handbuch)
-[[airflow_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  ( Handbuch)
-[[consumption_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch ( Handbuch)
+`[[my_houses_volume]] 	Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
+`[[aNE]]			Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
+`[[preheating_power]]	Stromverbrauch des Vor-/Nachheizregisters ( Handbuch)`
+`[[max_airflow]]		Wie hoch ist der maximale Volumenstrom Deiner KWL? ( Handbuch)`
+`[[fanspeed_levels]]	Wieviele Stufen hat die KWL (meist von 1…8, also 8) ( Handbuch)`
+`[[airflow_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  ( Handbuch)`
+`[[consumption_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch ( Handbuch)`
 
-Hinweis: Die letzten beiden Werte und die daraus resultierenden Ergebnisse von einigen Berechnungen können immer nur Schätzungen sein. Sie werden u.a. auch vom Druckverlust der Anlage („Ventilatorkurve“, siehe Handbuch und frag Google), dem Zustand der Filter (z.B. Verschmutzung) und der Verwendung von Staub-/Hütchenfiltern auf den Abluftventilen beeinflußt.
+**Hinweis:** Die letzten beiden Werte und die daraus resultierenden Ergebnisse von einigen Berechnungen können immer nur Schätzungen sein. Sie werden u.a. auch vom Druckverlust der Anlage („Ventilatorkurve“, siehe Handbuch und frag Google), dem Zustand der Filter (z.B. Verschmutzung) und der Verwendung von Staub-/Hütchenfiltern auf den Abluftventilen beeinflußt.
 
-5.7 Neustart und Ablesen erster Werte
+## Neustart und Ablesen erster Werte
+
 Wenn SmartHome NG als Dienst läuft, diesen bitte in der Kommandozeile mit
-service smarthome stop
-service smarthome start
+
+`service smarthome stop`
+`service smarthome start`
+
 neu starten. Wer sich nicht sicher ist - ein ‚reboot‘ startet das komplette System neu.
+
 Ist das Backend-Plugin installiert (was in der Regel der Fall ist), erscheinen in diesem nach dem Neustart die sogenannten „Items“ in einer Baustruktur. Wenn alles auf Anhieb geklappt hat, kann man dort z.B. unter „ventilation > RS485 > _fanspeed“ die aktuelle Lüfterstufe der KWL ablesen.
-5.8 Troubleshooting
+
+## Troubleshooting
+
 Die meisten Supportfälle im Forum hatten bisher drei Ursachen:
 Problem: Keine Daten
 Lösung: Bitte nochmal die Anschlusskabel prüfen und ggf. mal „A“ und „B“ bzw. „+“ und „-“ vertauschen (sollte eigentlich keine Rolle spielen; tut es aber manchmal trotzdem). Wenn es das war, erscheinen nach spätestens 60s ohne Neustart die Werte im Backend.
