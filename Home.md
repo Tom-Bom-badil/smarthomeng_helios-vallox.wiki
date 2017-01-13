@@ -21,7 +21,11 @@ Natürlich ist auch eine Aufzeichnung und Darstellung er Betriebsdaten möglich:
 
 ![test2](https://cloud.githubusercontent.com/assets/20954551/21944689/d25506ba-d9d7-11e6-8cc4-66316f7ea409.png)
 
- Auch eine neue Wochenschaltuhr wurde implementiert, da die auf dem Bedienteil einfach nur 'grausam' zu bedienen ist.
+Auch eine neue Wochenschaltuhr wurde implementiert, da die auf dem Bedienteil einfach nur 'grausam' zu bedienen ist:
+
+![test3](https://cloud.githubusercontent.com/assets/20954551/21944797/58da0a50-d9d8-11e6-9f2e-b4fc629e71f9.png)
+
+Und natürlich vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche etc.
 
 # Wie funktioniert das?
 
