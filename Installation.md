@@ -8,12 +8,7 @@ Beide befinden sich in einer .zip-Datei. Der letzte „öffentliche“ Stand ist
 
 # Installation und Inbetriebnahme des Plugins (SmartHomeNG)
 
-## Hinweise
-* Ich empfehle dringend die Einrichtung von Samba auf dem System, wo SmartHomeNG läuft (Bestandteil der Komplettanleitung und des fertigen Images, siehe [hier](https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung#samba-einrichten)). Dann kann mit dem Windows Explorer direkt auf den Pi oder das NAS zugegriffen werden, bei mir z.B. über die Eingabe des Rasberry-Pi Rechnernamens \\kwlpi, oder über Durchklicken von der Netzwerkumgebung aus.
-* Weiterhin wird ein Programm benötigt , umd vom PC eine Kommandozeile auf dem System öffnen zu können, auf dem SmartHomeNG installiert ist. Putty ist hier der Quasi-Standard.
-* Und last but not least – auch ein guter Editor sollte auf dem PC installiert sein, da das Standardprogramm „Notepad“ Unix-Dateien nicht vernünftig bearbeiten kann. Hier empfiehlt sich Notepad++ (zur Benutzung: Datei anklick, rechte Maustaste, Öffnen mit ...).
-
-# Vorbereitende Arbeiten
+## Vorbereitende Arbeiten
 
 (Nur für Update einer bestehenden Installation: Es wird empfohlen, das Verzeichnis /usr/local/smarthome/plugins/helios vor der Installation manuell zu leeren, da sich hier auch ein Cache-Verzeichnis des vorhandenen Plugins befindet.)
 
