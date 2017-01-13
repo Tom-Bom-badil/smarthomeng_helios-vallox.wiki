@@ -2,6 +2,14 @@
 
 Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfiguration und Inbetriebnahme des Grundsystems eingegangen wird. Diese Doku setzt voraus, dass SmartHomeNG, RS485-Schnittstelle und smartVISU fertig installiert und konfiguriert sind und bereits „laufen“. Individuellen Support gibt die Community in den jeweiligen Foren.
 
+Trotzdem ein paar Tips:
+
+> * Ich empfehle dringend die Einrichtung von Samba auf dem System, wo SmartHomeNG läuft (Bestandteil der Komplettanleitung und des fertigen Images, siehe [hier](https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung#samba-einrichten)). Dann kann mit dem Windows Explorer direkt auf den Pi oder das NAS zugegriffen werden, bei mir z.B. über die Eingabe des Rasberry-Pi Rechnernamens \\kwlpi, oder über Durchklicken von der Netzwerkumgebung aus.
+
+> * Weiterhin wird ein Programm benötigt , umd vom PC eine Kommandozeile auf dem System öffnen zu können, auf dem SmartHomeNG installiert ist. [Putty](http://www.putty.org/) ist hier der Quasi-Standard.
+
+> * Und last but not least – auch ein guter Editor sollte auf dem PC installiert sein, da das Standardprogramm „Notepad“ Unix-Dateien nicht vernünftig bearbeiten kann. Hier empfiehlt sich [Notepad++](https://notepad-plus-plus.org/) (zur Benutzung: Datei anklicken, rechte Maustaste, Öffnen mit, Notepad++).
+
 # Installation und Inbetriebnahme des Plugins (SmartHomeNG)
 
 > Tip: Vor der Installation sollte das Betriebssystem und seine Komponenten
