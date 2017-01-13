@@ -89,14 +89,14 @@ Bitte die folgenden Zeilen hinzufügen:
 Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu Deinem Haus und Deiner Anlage. Hierzu die Datei öffnen und folgende Werte bearbeiten:
 
 ```python
-`[[my_houses_volume]] 	Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
-`[[aNE]]			Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
-`[[preheating_power]]	Stromverbrauch des Vor-/Nachheizregisters ( Handbuch)`
-`[[max_airflow]]		Wie hoch ist der maximale Volumenstrom Deiner KWL? ( Handbuch)`
-`[[fanspeed_levels]]	Wieviele Stufen hat die KWL (meist von 1…8, also 8) ( Handbuch)`
-`[[airflow_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  ( Handbuch)`
-`[[consumption_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch ( Handbuch)`
-```python
+`[[my_houses_volume]]     Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
+`[[aNE]]                  Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
+`[[preheating_power]]     Stromverbrauch des Vor-/Nachheizregisters ( Handbuch)`
+`[[max_airflow]]          Wie hoch ist der maximale Volumenstrom Deiner KWL? ( Handbuch)`
+`[[fanspeed_levels]]      Wieviele Stufen hat die KWL (meist von 1…8, also 8) ( Handbuch)`
+`[[airflow_per_mode]]     fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  ( Handbuch)`
+`[[consumption_per_mode]] fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch ( Handbuch)`
+```
 
 **Hinweis:** Die letzten beiden Werte und die daraus resultierenden Ergebnisse von einigen Berechnungen können immer nur Schätzungen sein. Sie werden u.a. auch vom Druckverlust der Anlage („Ventilatorkurve“, siehe Handbuch und frag Google), dem Zustand der Filter (z.B. Verschmutzung) und der Verwendung von Staub-/Hütchenfiltern auf den Abluftventilen beeinflußt.
 
