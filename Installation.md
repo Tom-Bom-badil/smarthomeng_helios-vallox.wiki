@@ -186,3 +186,7 @@ Diese Einstellungen sind eigentlich nur für die Entwickler interessant, um schn
 Bitte ändere diese Punkte nur, wenn Du weißt, was Du tust - sie verändern / verfälschen die Anzeige des Widgets.
 
 Da aber schon häufiger Fragen zu diesen Einträgen kamen, habe ich diese Zeilen in die Doku mit aufgenommen.
+
+## Troubleshooting
+
+[ToDo]
