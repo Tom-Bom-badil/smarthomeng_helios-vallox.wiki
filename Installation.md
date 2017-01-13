@@ -48,27 +48,27 @@ Bitte die folgenden Zeilen hinzufügen:
 ```
 Den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen.
 
-**Tip:** 
-***
-Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /dev/ttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein. Über den Befehl
+> **Tip:** 
+> ***
+> Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /dev/ttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein. Über den Befehl
 
-```bash
-lsusb
-```
-werden alle installierten USB-Einheiten angezeigt. Über
+> ```bash
+> lsusb
+> ```
+> werden alle installierten USB-Einheiten angezeigt. Über
 
-```bash
-ls -l /dev/ttyUSB0
-```
-lässt sich abfragen, ob eine bestimmte Schnittstelle existiert (hier: ttyUSB0). Und mit dem Befehl
+> ```bash
+> ls -l /dev/ttyUSB0
+> ```
+> lässt sich abfragen, ob eine bestimmte Schnittstelle existiert (hier: ttyUSB0). Und mit dem Befehl
 
-```bash
-cat /dev/ttyUSB0
-```
+> ```bash
+> cat /dev/ttyUSB0
+> ```
 
-wird angezeigt, was dort gerade empfangen wird. (Achtung - Binärdaten; kann und wird zu 'kryptischen' Anzeigen führen. Wenn nichts angezeigt wird, ggf. mehrfach ausführen. Mit Ctrl-D beenden, wenn es nicht automatisch beendet wird.)
+> wird angezeigt, was dort gerade empfangen wird. (Achtung - Binärdaten; kann und wird zu 'kryptischen' Anzeigen führen. Wenn nichts angezeigt wird, ggf. mehrfach ausführen. Mit Ctrl-D beenden, wenn es nicht automatisch beendet wird.)
 
-Ist der RS485-Bus noch nicht angeschlossen, wird natürlich auch nichts empfangen.
+> Und: Ist der RS485-Bus noch nicht angeschlossen, wird natürlich auch nichts empfangen. ;-)
 
 ## /usr/local/smarthome/etc/logic.conf
 
