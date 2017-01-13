@@ -23,3 +23,11 @@ Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL auch 
 In den meisten Fällen wird die Visu auf dem gleichen System wie SmartHomeNG installiert.
 
 Auch die smartVISU ist Open Source, kostenlos und wird von einer aktiven Entwicklergemeinde gepflegt (überwiegend den gleichen Leuten wie bei SmartHomeNG). Das Projekt ist hier auf [hier](https://github.com/Martin-Gleiss/smartvisu/wiki) zu finden, der Support erfolgt wie bei SmartHomeNG im [KNX User Forum](https://knx-user-forum.de/forum/supportforen/smartvisu).
+
+# Weitere Hinweise
+
+* Ich empfehle dringend die Einrichtung von Samba auf dem System, wo SmartHomeNG läuft (Bestandteil der Komplettanleitung und des fertigen Images, siehe [hier](https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung#samba-einrichten)). Dann kann mit dem Windows Explorer direkt auf den Pi oder das NAS zugegriffen werden, bei mir z.B. über die Eingabe des Rasberry-Pi Rechnernamens \\kwlpi, oder über Durchklicken von der Netzwerkumgebung aus.
+
+* Weiterhin wird ein Programm benötigt , umd vom PC eine Kommandozeile auf dem System öffnen zu können, auf dem SmartHomeNG installiert ist. Putty ist hier der Quasi-Standard.
+
+* Und last but not least – auch ein guter Editor sollte auf dem PC installiert sein, da das Standardprogramm „Notepad“ Unix-Dateien nicht vernünftig bearbeiten kann. Hier empfiehlt sich Notepad++ (zur Benutzung: Datei anklick, rechte Maustaste, Öffnen mit ...).
