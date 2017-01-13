@@ -14,8 +14,8 @@ Beide befinden sich in einer .zip-Datei. Der letzte „öffentliche“ Stand ist
 
 Vor der Installation sollte das Betriebssystem und seine Komponenten per Kommandozeile auf den letzten Stand gebracht werden (Achtung - dies kann manchmal eine ziemliche Weile dauern):
 
-`    sudo apt-get update`
-`    sudo apt-get upgrade`
+`    sudo apt-get update
+    sudo apt-get upgrade`
 
 Nun muss noch die Unterstützung für serielle Schnittstellen installiert werden:
 sudo apt-get install python-serial
