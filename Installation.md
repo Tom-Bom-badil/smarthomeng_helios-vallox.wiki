@@ -14,8 +14,10 @@ _(Nur für Update einer bestehenden Installation: Es wird empfohlen, das Verzeic
 
 Vor der Installation sollte das Betriebssystem und seine Komponenten per Kommandozeile auf den letzten Stand gebracht werden (Achtung - dies kann manchmal eine ziemliche Weile dauern):
 
-```sudo apt-get update
-sudo apt-get upgrade```
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+```
 
 Nun muss noch die Unterstützung für serielle Schnittstellen installiert werden:
 
