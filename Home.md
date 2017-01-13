@@ -15,7 +15,13 @@ Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Ho
 
 ![test](https://cloud.githubusercontent.com/assets/20954551/21942760/9c3e407c-d9ce-11e6-8897-18c34fc321a5.png)
 
-Dieses Bild zeigt die Software im Einsatz - die roten Warnicons werden natürlich nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Frostschutz oder Anlagenfehler. Auch eine neue Wochenschaltuhr wurde implementiert, da die auf dem Bedienteil einfach nur 'grausam' zu bedienen ist.
+Dieses Bild zeigt die Software im Einsatz - die roten Warnicons werden natürlich nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Frostschutz oder Anlagenfehler.
+
+Natürlich ist auch eine Aufzeichnung und Darstellung er Betriebsdaten möglich:
+
+![test2](https://cloud.githubusercontent.com/assets/20954551/21944689/d25506ba-d9d7-11e6-8cc4-66316f7ea409.png)
+
+ Auch eine neue Wochenschaltuhr wurde implementiert, da die auf dem Bedienteil einfach nur 'grausam' zu bedienen ist.
 
 # Wie funktioniert das?
 
