@@ -19,6 +19,8 @@
 <br/>&nbsp;[- Erster Start](https://github.com/Tom-Bom-badil/helios/wiki/Installation#neustart-und-ablesen-erster-werte)
 <br/>&nbsp;[- Troubleshooting](https://github.com/Tom-Bom-badil/helios/wiki/Installation#troubleshooting)
 * [Installation des Widgets](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation-und-inbetriebnahme-des-widgets-smartvisu)
+<br/>&nbsp;[- Installation](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation-1)
+<br/>&nbsp;[- Einbindung in die Seite](https://github.com/Tom-Bom-badil/helios/wiki/Installation#einbindung-des-widgets-in-deine-webseite)
+<br/>&nbsp;[- Interne Schalter](https://github.com/Tom-Bom-badil/helios/wiki/Installation#interne-schalter)
+<br/>&nbsp;[- Troubleshooting](https://github.com/Tom-Bom-badil/helios/wiki/Installation#troubleshooting-1)
 
-
-...
