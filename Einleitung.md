@@ -2,9 +2,12 @@
 
 Ziel dieses Projektes ist das Lesen, Schreiben und Visualisieren von Daten einer Kontrollierten Wohnraumlüftung (KWL) der Firmen Helios und Vallox im Browser, sowie die Einstellung und Schaltung von Parametern. Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unterstützten Geräte weder eine App noch eine Browseranbindung.
 
-Das Projekt besteht aus 2 Teilen - einer Erweiterung für SmartHomeNG zur Datenanbindung („Plugin“), und einer Erweiterung für die smartVISU zur Darstellung im Browserfenster („Widget“).
+Das Projekt besteht aus 2 Teilen:
 
-Welcher Browser zur Visualisierung der KWL verwendet wird, ist egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
+* einer Erweiterung für [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zur Datenanbindung („Plugin“),
+* einer Erweiterung für die [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zur Darstellung im Browserfenster („Widget“).
+
+Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
 Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Installation und Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
