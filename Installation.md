@@ -21,14 +21,25 @@ sudo apt-get upgrade
 
 Nun muss noch die Unterstützung für serielle Schnittstellen installiert werden:
 
-`sudo apt-get install python-serial`
+```bash
+sudo apt-get install python-serial
+```
 
 ## Installation
-Das Unterverzeichnis „smarthome“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien unter /usr/local/smarthome kopiert werden (oder halt dort, wo SmartHomeNG alternativ installiert wurde).
+
+Das Unterverzeichnis „smarthome“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien nach
+
+```bash
+/usr/local/smarthome
+```
+kopiert werden (oder halt dorthin, wo SmartHomeNG alternativ installiert wurde).
+
 Abschließend sind noch einige Einträge in drei Konfigurationsdateien vorzunehmen.
 
 ## /usr/local/smarthome/etc/plugin.conf
-BashLexer
+
+Bitte die folgenden Zeilen hinzufügen:
+
 ```python
 [helios]
     class_name = helios
@@ -36,7 +47,11 @@ BashLexer
     tty = /dev/ttyUSB0               # put your serial port here (usually /dev/ttyUSB0 or /dev/ttyAMA0)
     cycle = 60                       # update interval in seconds; ex-default: 300
 ```
-Bitte den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen. Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /devttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein.
+Den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen.
+
+**Tip:** Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /devttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein.
+
+
 
 ## /usr/local/smarthome/etc/logic.conf
 
