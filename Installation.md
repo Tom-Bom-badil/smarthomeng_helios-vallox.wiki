@@ -27,11 +27,11 @@ Abschließend sind noch einige Einträge in drei Konfigurationsdateien vorzunehm
 
 ## /usr/local/smarthome/etc/plugin.conf
 
-[helios]
-    class_name = helios
-    class_path = plugins.helios
-    tty = /dev/ttyUSB0               # put your serial port here (usually /dev/ttyUSB0 or /dev/ttyAMA0)
-    cycle = 60                       # update interval in seconds; ex-default: 300
+> [helios]
+>     class_name = helios
+>     class_path = plugins.helios
+>     tty = /dev/ttyUSB0               # put your serial port here (usually /dev/ttyUSB0 or /dev/ttyAMA0)
+>     cycle = 60                       # update interval in seconds; ex-default: 300
 
 Bitte den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen. Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /devttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein.
 
