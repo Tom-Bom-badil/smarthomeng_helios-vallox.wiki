@@ -18,8 +18,8 @@ Mit einem fertig installierten und konfigurierten SmartHomeNG und der RS485-Schn
 
 # smartVISU
 
-Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL auch bedienen möchte, benötigt eine smartVISU.
+Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL auch bedienen möchte, benötigt die smartVISU. In den meisten Fällen wird diese auf dem gleichen System wie SmartHomeNG installiert. Auch diese ist Open Source, kostenlos und wird von einer aktiven Entwicklergemeinde gepflegt (überwiegend den gleichen Leuten wie bei SmartHomeNG).
 
-Auch diese ist Open Source, kostenlos und wird von einer aktiven Entwicklergemeinde gepflegt. Für die smartVISU wurde ebenfalls eine Erweiterung („Widget“) geschrieben, das die Darstellung der KWL-Daten aus smarthome.py im Browser übernimmt.
+Für die smartVISU wurde ebenfalls eine Erweiterung („Widget“) geschrieben, das die Darstellung der KWL-Daten aus SmartHomeNG im Browser übernimmt.
 
-Ähnlich wie bei SmartHomeNG ist das Projekt hier auf [hier](https://github.com/Martin-Gleiss/smartvisu/wiki) zu finden, der Support erfolgt ebenfalls im [KNX User Forum](https://knx-user-forum.de/forum/supportforen/smartvisu).
+Das Projekt ist ebenfalls hier auf [hier](https://github.com/Martin-Gleiss/smartvisu/wiki) zu finden, der Support erfolgt wie bei SmartHomeNG im [KNX User Forum](https://knx-user-forum.de/forum/supportforen/smartvisu).
