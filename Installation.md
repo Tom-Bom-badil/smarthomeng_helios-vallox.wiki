@@ -168,10 +168,10 @@ Die ersten beiden Zeilen binden die Widgets für UZSU und Helios/Vallox zur Benu
 ```html
 {{ helios.show_widget(id, use_uzsu, title) }}
 
-id		Eine in dieser HTML-Datei _eindeutige_ (!) Bezeichnung für das Widget
-		(keine Leerzeichen verwenden!).
-use_uzsu	True / False (UZSU benutzen oder nicht?
-title		(Optionaler) Titel für das Fenster.
+id          Eine in dieser HTML-Datei _eindeutige_ (!) Bezeichnung für das Widget
+            (keine Leerzeichen verwenden!).
+use_uzsu    True / False (UZSU benutzen oder nicht?
+title       (Optionaler) Titel für das Fenster.
 ```
 
 ## Interne Schalter
@@ -181,7 +181,7 @@ In der Datei /var/www/smartVISU/widgets/helios.html können im Kopf noch folgend
 ```html
 {% set debug_mode = false %}	      True = Anzeige von Zusatzinformationen (für Entwickler gedacht).
 {% set documentation_mode = false %}  True = Anzeige aller Icons (für Entwickler gedacht).
-```html
+```
 
 Diese Einstellungen sind eigentlich nur für die Entwickler interessant, um schnell Zugriff auf bestimmte Informationen zu haben und diese Dokumentation erstellen zu können. 
 
