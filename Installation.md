@@ -4,13 +4,6 @@ Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfigur
 
 # Installation und Inbetriebnahme des Plugins (SmartHomeNG)
 
-## Vorbereitende Arbeiten
-
-> Tip: (Nur für Update einer bestehenden Installation):
-> Es wird empfohlen, das Verzeichnis /usr/local/smarthome/plugins/helios
-> vor der Installation manuell zu leeren, da sich hier auch ein
-> Cache-Verzeichnis des vorhandenen Plugins befindet.
-***
 > Tip: Vor der Installation sollte das Betriebssystem und seine Komponenten
 > per Kommandozeile auf den letzten Stand gebracht werden
 > (Achtung - dies kann manchmal eine ziemliche Weile dauern):
@@ -19,6 +12,13 @@ Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfigur
 > sudo apt-get update
 > sudo apt-get upgrade
 > ```
+>
+***
+>
+> Tip: (Nur für Update einer bestehenden Installation):
+> Es wird empfohlen, das Verzeichnis /usr/local/smarthome/plugins/helios
+> vor der Installation manuell zu leeren, da sich hier auch ein
+> Cache-Verzeichnis des vorhandenen Plugins befindet.
 
 ## Installation
 
