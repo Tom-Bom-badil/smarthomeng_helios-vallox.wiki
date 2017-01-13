@@ -26,12 +26,14 @@ Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese z
 
 # Wie funktioniert das? (vereinfacht)
 
-Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“ (meist im Klemmkasten direkt an der Anlage). Durch die Simulation einer weiteren Fernbedienung im Plugin werden nun über RS485 mittels vordefinierter Befehle Daten angefordert und gesendet.
+Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“.
 
-Die Daten werden SmartHomeNG in sogenannten „Items“ gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
+Durch die Simulation einer weiteren Fernbedienung werden durch das Plugin nun mittels vordefinierter Befehle Daten angefordert und gesendet. Die Daten werden in SmartHomeNG in sogenannten „Items“ gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
 
-Über eine Standard-Schnittstelle tauscht SmartHomeNG Daten mit der smartVISU Daten aus. Für die KWL wurde die Visu um ein zusätzliches Widget erweitert, das vorgefertigten HTML Code enthält.
+Über eine Standard-Schnittstelle tauscht SmartHomeNG Daten mit der smartVISU Daten aus.
 
-Somit lässt sich mit einer einzigen HTML-Zeile die komplette KWL-Visualisierung an beliebiger Stelle in die Visu integrieren. Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU eine Echtzeit-Verbindung zum Endgerät her, so dass die angezeigten Werte auch ohne Refresh („F5“) im Browser aktualisiert werden.
+Für die KWL wurde die Visu um ein zusätzliches Widget erweitert, das vorgefertigten HTML Code enthält. Somit lässt sich mit einer einzigen HTML-Zeile die komplette KWL-Visualisierung an beliebiger Stelle in die Visu integrieren.
+
+Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU eine Echtzeit-Verbindung zum Endgerät her, so dass die angezeigten Werte auch ohne Refresh („F5“) im Browser aktualisiert werden.
 
 <Bild>
