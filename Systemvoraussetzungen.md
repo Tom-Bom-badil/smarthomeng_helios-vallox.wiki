@@ -24,11 +24,6 @@ In den meisten Fällen wird die Visu auf dem gleichen System wie SmartHomeNG ins
 
 Auch die smartVISU ist Open Source, kostenlos und wird von einer aktiven Entwicklergemeinde gepflegt (überwiegend den gleichen Leuten wie bei SmartHomeNG). Das Projekt ist hier auf [hier](https://github.com/Martin-Gleiss/smartvisu/wiki) zu finden, der Support erfolgt wie bei SmartHomeNG im [KNX User Forum](https://knx-user-forum.de/forum/supportforen/smartvisu).
 
-***
-
-Tip:
-Grundsätzlich empfiehlt es sich, vor Installation des Helios-Widgets die UZSU (Universelle Zeitschaltuhr) betriebsfertig zu haben. Weitere Informationen dazu sind hier zu finden: https://github.com/mworion/uzsu_widget.
-
 # Weitere Hinweise
 
 * Ich empfehle dringend die Einrichtung von Samba auf dem System, wo SmartHomeNG läuft (Bestandteil der Komplettanleitung und des fertigen Images, siehe [hier](https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung#samba-einrichten)). Dann kann mit dem Windows Explorer direkt auf den Pi oder das NAS zugegriffen werden, bei mir z.B. über die Eingabe des Rasberry-Pi Rechnernamens \\kwlpi, oder über Durchklicken von der Netzwerkumgebung aus.
