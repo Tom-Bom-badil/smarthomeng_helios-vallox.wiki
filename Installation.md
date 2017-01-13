@@ -88,7 +88,7 @@ Bitte die folgenden Zeilen hinzufügen:
 
 Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu Deinem Haus und Deiner Anlage. Hierzu die Datei öffnen und folgende Werte bearbeiten:
 
-```python
+```bash
 [[my_houses_volume]]     Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (-> Hauspläne)
 [[aNE]]                  Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (-> Hauspläne)
 [[preheating_power]]     Stromverbrauch des Vor-/Nachheizregisters (-> Handbuch)
