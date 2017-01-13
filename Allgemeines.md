@@ -28,11 +28,11 @@ Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese z
 
 Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“.
 
-Durch die Simulation einer weiteren Fernbedienung werden durch das Plugin nun mittels vordefinierter Befehle Daten angefordert und gesendet. Die Daten werden in SmartHomeNG in sogenannten „Items“ gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
+Das Plugin simuliert eine zusätzliche Fernbedienung und kann mittels vordefinierter Befehle KWL-Daten anfordern und senden. Die Daten werden in SmartHomeNG in sogenannten „Items“ gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
 
-Über eine Standard-Schnittstelle tauscht SmartHomeNG Daten mit der smartVISU Daten aus.
+Über eine Standard-Schnittstelle übergibt SmartHomeNG Daten an die smartVISU zur Anzeige.
 
-Für die KWL wurde die Visu um ein zusätzliches Widget erweitert, das vorgefertigten HTML Code enthält. Somit lässt sich mit einer einzigen HTML-Zeile die komplette KWL-Visualisierung an beliebiger Stelle in die Visu integrieren.
+Für die KWL wurde diese Visu um ein zusätzliches "Widget" (vordefinierter Code und Layout) erweitert. Somit lässt sich mit einer einzigen HTML-Zeile die komplette KWL-Visualisierung an beliebiger Stelle in die Visu integrieren.
 
 Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU eine Echtzeit-Verbindung zum Endgerät her, so dass die angezeigten Werte auch ohne Refresh („F5“) im Browser aktualisiert werden.
 
