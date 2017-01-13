@@ -49,7 +49,9 @@ Bitte die folgenden Zeilen hinzufügen:
 ```
 Den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen.
 
-**Tip:** Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /dev/ttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein. Über den Befehl
+**Tip:** 
+***
+Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /dev/ttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein. Über den Befehl
 
 ```bash
 lsusb
@@ -65,7 +67,9 @@ lässt sich abfragen, ob eine bestimmte Schnittstelle existiert (hier: ttyUSB0).
 cat /dev/ttyUSB0
 ```
 
-wird angezeigt, was dort gerade empfangen wird. (Achtung - Binärdaten; kann zu 'kryptischen' Anzeigen führen. Wenn nichts angezeigt wird, ggf. mehrfach ausführen. Mit Ctrl-D beenden, wenn es nicht automatisch beendet wird.)
+wird angezeigt, was dort gerade empfangen wird. (Achtung - Binärdaten; kann und wird zu 'kryptischen' Anzeigen führen. Wenn nichts angezeigt wird, ggf. mehrfach ausführen. Mit Ctrl-D beenden, wenn es nicht automatisch beendet wird.)
+
+Ist der RS485-Bus noch nicht angeschlossen, wird natürlich auch nichts empfangen.
 
 ## /usr/local/smarthome/etc/logic.conf
 
@@ -78,12 +82,13 @@ Bitte die folgenden Zeilen hinzufügen:
 [booster_logic]
     filename = helios_logics.py	
     watch_item = ventilation.booster_mode.logics.switch
-```python
+```
 
 ## /usr/local/smarthome/items/helios.conf
 
 Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu Deinem Haus und Deiner Anlage. Hierzu die Datei öffnen und folgende Werte bearbeiten:
 
+```python
 `[[my_houses_volume]] 	Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
 `[[aNE]]			Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (Hauspläne)`
 `[[preheating_power]]	Stromverbrauch des Vor-/Nachheizregisters ( Handbuch)`
@@ -91,6 +96,7 @@ Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu De
 `[[fanspeed_levels]]	Wieviele Stufen hat die KWL (meist von 1…8, also 8) ( Handbuch)`
 `[[airflow_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  ( Handbuch)`
 `[[consumption_per_mode]]	fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch ( Handbuch)`
+```python
 
 **Hinweis:** Die letzten beiden Werte und die daraus resultierenden Ergebnisse von einigen Berechnungen können immer nur Schätzungen sein. Sie werden u.a. auch vom Druckverlust der Anlage („Ventilatorkurve“, siehe Handbuch und frag Google), dem Zustand der Filter (z.B. Verschmutzung) und der Verwendung von Staub-/Hütchenfiltern auf den Abluftventilen beeinflußt.
 
