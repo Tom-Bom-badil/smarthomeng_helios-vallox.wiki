@@ -86,16 +86,16 @@ Bitte die folgenden Zeilen hinzufügen:
 
 ## /usr/local/smarthome/items/helios.conf
 
-Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu Deinem Haus und Deiner Anlage. Hierzu die Datei öffnen und folgende Werte bearbeiten:
+Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu Deinem Haus und Deiner Anlage. Hierzu die Datei öffnen und im Abschnitt [[settings]] den Eintrag "value =" für folgende Werte bearbeiten:
 
-```bash
-[[my_houses_volume]]     Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (-> Hauspläne)
-[[aNE]]                  Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (-> Hauspläne)
-[[preheating_power]]     Stromverbrauch des Vor-/Nachheizregisters (-> Handbuch)
-[[max_airflow]]          Wie hoch ist der maximale Volumenstrom Deiner KWL? (-> Handbuch)
-[[fanspeed_levels]]      Wieviele Stufen hat die KWL (meist von 1…8, also 8) (-> Handbuch)
-[[airflow_per_mode]]     fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  (-> Handbuch)
-[[consumption_per_mode]] fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch (-> Handbuch)
+```python
+[[[my_houses_volume]]]      Welches Volumen durchströmt die Luft der KWL in Deinem Haus? (siehe Hauspläne)
+[[[aNE]]]                   Welche Fläche durchströmt die Luft der KWL in Deinem Haus? (siehe Hauspläne)
+[[[preheating_power]]]      Stromverbrauch des Vor-/Nachheizregisters (siehe Handbuch)
+[[[max_airflow]]]           Wie hoch ist der maximale Volumenstrom Deiner KWL? (siehe Handbuch)
+[[[fanspeed_levels]]]       Wieviele Stufen hat die KWL (meist von 1…8, also 8) (siehe Handbuch)
+[[[airflow_per_mode]]]     fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  (siehe Handbuch)
+[[[consumption_per_mode]]] fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch (siehe Handbuch)
 ```
 
 **Hinweis:** Die letzten beiden Werte und die daraus resultierenden Ergebnisse von einigen Berechnungen können immer nur Schätzungen sein. Sie werden u.a. auch vom Druckverlust der Anlage („Ventilatorkurve“, siehe Handbuch und frag Google), dem Zustand der Filter (z.B. Verschmutzung) und der Verwendung von Staub-/Hütchenfiltern auf den Abluftventilen beeinflußt.
@@ -104,29 +104,44 @@ Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu De
 
 Wenn SmartHome NG als Dienst läuft, diesen bitte in der Kommandozeile mit
 
-`service smarthome stop`
-`service smarthome start`
+```bash
+service smarthome stop
+service smarthome start
+```
 
-neu starten. Wer sich nicht sicher ist - ein ‚reboot‘ startet das komplette System neu.
+neu starten. Wer sich nicht sicher ist - ein
+
+```bash
+reboot
+```
+
+startet das komplette System neu.
 
 Ist das Backend-Plugin installiert (was in der Regel der Fall ist), erscheinen in diesem nach dem Neustart die sogenannten „Items“ in einer Baustruktur. Wenn alles auf Anhieb geklappt hat, kann man dort z.B. unter „ventilation > RS485 > _fanspeed“ die aktuelle Lüfterstufe der KWL ablesen.
 
 ## Troubleshooting
 
 Die meisten Supportfälle im Forum hatten bisher drei Ursachen:
-Problem: Keine Daten
+
+**Problem: Keine Daten**
+
 Lösung: Bitte nochmal die Anschlusskabel prüfen und ggf. mal „A“ und „B“ bzw. „+“ und „-“ vertauschen (sollte eigentlich keine Rolle spielen; tut es aber manchmal trotzdem). Wenn es das war, erscheinen nach spätestens 60s ohne Neustart die Werte im Backend.
-Problem: Immer noch keine Daten, trotz 100% korrekter Verkabelung
-Lösung: Es wurde vergessen, die Datei plugin.conf zu bearbeiten, oder der Port ist dort falsch angegeben. Ob auf dem Port etwas ankommt, ermittelt man z.B. mit cat /dev/ttyUSB0 (oder wie auch immer Dein Port heisst; Befehl ggf. mehrfach ausführen, es sollte Datenmüll auf dem Bildschirm erscheinen, da Binärdaten ausgegeben werden).
+
+**Problem: Immer noch keine Daten, trotz 100% korrekter Verkabelung**
+
+Lösung: Es wurde vergessen, die Datei plugin.conf zu bearbeiten, oder der Port ist dort falsch angegeben.
 Achtung: Änderungen an der plugin.conf erfordern einen Neustart von SmartHomeNG.
-Problem: Immer noch keine oder fehlerhafte Daten
+
+**Problem: Immer noch keine oder fehlerhafte Daten**
+
 Lösung: Auf einigen Systemen machen die Standardeinstellungen des USB-Ports Probleme. Dies kommt kurioserweise nur auf einigen wenigen Systemen vor und hängt vermutlich mit dem verwendeten Seriell-USB-Konverter zusammen.
-Hilfestellung bietet die kurze 4-Punkte-Checkliste hier: https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=650305#post650305. 
-Ansonsten bitte mal diesen (https://knx-user-forum.de/forum/supportforen/smarthome-py/37489-helios-kwl-200-pro-per-usb-rs485-adapter-steuern?p=609365#post609365) und diesen (http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_Serial.html) Beitrag durcharbeiten, dort werden weitere Hinweise gegeben, wie man die USB-Schnittstelle mit dem Adapter zum Laufen bekommt.
+
+Hilfestellung bietet die kurze 4-Punkte-Checkliste [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=650305#post650305). Ansonsten auch bitte mal [diesen](https://knx-user-forum.de/forum/supportforen/smarthome-py/37489-helios-kwl-200-pro-per-usb-rs485-adapter-steuern?p=609365#post609365) und [diesen](http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_Serial.html) Beitrag durcharbeiten, dort werden weitere Hinweise gegeben, wie man die USB-Schnittstelle zum Laufen bekommt.
 
 # Installation und Inbetriebnahme des Widgets (smartVISU)
 
 ## Vorbereitende Arbeiten
+
 Grundsätzlich empfiehlt es sich, vor Installation des Helios-Widgets die UZSU (Universelle Zeitschaltuhr) betriebsfertig zu haben. Weitere Informationen dazu sind hier zu finden: https://github.com/mworion/uzsu_widget.
 
 ## Installation
