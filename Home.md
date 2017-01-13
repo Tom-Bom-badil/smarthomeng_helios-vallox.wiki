@@ -13,7 +13,7 @@ Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so ka
 
 Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
-![test](https://cloud.githubusercontent.com/assets/20954551/21942760/9c3e407c-d9ce-11e6-8897-18c34fc321a5.png)
+<p style="text-align:center;">![test](https://cloud.githubusercontent.com/assets/20954551/21942760/9c3e407c-d9ce-11e6-8897-18c34fc321a5.png)</p>
 
 # Wie funktioniert das?
 
