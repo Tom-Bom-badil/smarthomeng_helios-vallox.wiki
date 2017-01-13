@@ -2,10 +2,6 @@
 
 Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfiguration und Inbetriebnahme des Grundsystems eingegangen wird. Diese Doku setzt voraus, dass SmartHomeNG, RS485-Schnittstelle und smartVISU fertig installiert und konfiguriert sind und bereits „laufen“. Individuellen Support gibt die Community in den jeweiligen Foren.
 
-# Download von Plugin und Widget für Helios
-
-Beide befinden sich in einer .zip-Datei. Der letzte „öffentliche“ Stand ist immer [hier](www.kramkiste.net/helios.zip) zu finden.
-
 # Installation und Inbetriebnahme des Plugins (SmartHomeNG)
 
 ## Vorbereitende Arbeiten
@@ -24,15 +20,15 @@ Beide befinden sich in einer .zip-Datei. Der letzte „öffentliche“ Stand ist
 > sudo apt-get upgrade
 > ```
 
-Nun muss noch die Unterstützung für serielle Schnittstellen installiert werden:
+## Installation
+
+Zuerst muss die Python-Unterstützung für serielle Schnittstellen installiert werden:
 
 ```bash
 sudo apt-get install python-serial
 ```
 
-## Installation
-
-Das Unterverzeichnis „smarthome“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien nach
+Alle notwendigen Dateien sowohl für das Plugin als auch für das Widget befinden sich in einer helios.zip Datei. Der letzte „öffentliche“ Stand ist immer [hier](www.kramkiste.net/helios.zip) zu finden. Das Unterverzeichnis „smarthome“ enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien nach
 
 ```bash
 /usr/local/smarthome
