@@ -48,9 +48,7 @@ Bitte die folgenden Zeilen hinzufügen:
 ```
 Den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen.
 
-> **Tip:** 
-> ***
-> Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /dev/ttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein. Über den Befehl
+> **Tip:** Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /dev/ttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein. Über den Befehl
 
 > ```bash
 > lsusb
