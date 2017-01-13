@@ -15,7 +15,7 @@ Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Ho
 
 ![test4](https://cloud.githubusercontent.com/assets/20954551/21944917/dbd8f876-d9d8-11e6-99b4-36c65ce0331d.png)
 
-Das obere Bild zeigt die Software im Einsatz - die roten Icons werden natürlich nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
+Das obere Bild zeigt die Software im Einsatz - die roten Icons werden nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
 
 Natürlich ist auch eine Aufzeichnung und Darstellung er Betriebsdaten möglich:
 
@@ -25,7 +25,7 @@ Auch eine neue "Wochenschaltuhr" wurde implementiert, da das Original auf dem Be
 
 ![test5](https://cloud.githubusercontent.com/assets/20954551/21944947/f85f9c2a-d9d8-11e6-80a9-56ad65142278.png)
 
-Und natürlich vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche, Vergleich der aktuellen Luftaustauschrate mit den DIN-Anforderungen usw.
+Und vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche, Vergleich der aktuellen Luftaustauschrate mit den DIN-Anforderungen usw.
 
 # Wie funktioniert das?
 
