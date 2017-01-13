@@ -49,18 +49,36 @@ Bitte die folgenden Zeilen hinzufügen:
 ```
 Den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen.
 
-**Tip:** Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /devttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein.
+**Tip:** Die serielle Schnittstelle kann vom Betriebssystem in den meisten Fällen über /dev/ttyUSB0 oder /dev/ttyAMA0 angesprochen werden. Befinden sich mehrere serielle Schnittstellen im System, kann der Port auch ein anderer sein. Über den Befehl
 
+```bash
+lsusb
+```
+werden alle installierten USB-Einheiten angezeigt. Über
 
+```bash
+ls -l /dev/ttyUSB0
+```
+lässt sich abfragen, ob eine bestimmte Schnittstelle existiert (hier: ttyUSB0). Und mit dem Befehl
+
+```bash
+cat /dev/ttyUSB0
+```
+
+wird angezeigt, was dort gerade empfangen wird. (Achtung - Binärdaten; kann zu 'kryptischen' Anzeigen führen. Wenn nichts angezeigt wird, ggf. mehrfach ausführen. Mit Ctrl-D beenden, wenn es nicht automatisch beendet wird.)
 
 ## /usr/local/smarthome/etc/logic.conf
 
+Bitte die folgenden Zeilen hinzufügen:
+
+```python
 [fanspeed_uzsu_logic]
     filename = helios_logics.py
     watch_item = ventilation.fanspeed.fanspeed_uzsu
 [booster_logic]
     filename = helios_logics.py	
     watch_item = ventilation.booster_mode.logics.switch
+```python
 
 ## /usr/local/smarthome/items/helios.conf
 
