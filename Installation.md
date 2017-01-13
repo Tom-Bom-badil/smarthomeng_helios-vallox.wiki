@@ -28,14 +28,12 @@ Zuerst muss die Python-Unterstützung für serielle Schnittstellen installiert w
 sudo apt-get install python-serial
 ```
 
-Alle notwendigen Dateien sowohl für das Plugin als auch für das Widget befinden sich in einer helios.zip Datei. Der letzte „öffentliche“ Stand ist immer [hier](www.kramkiste.net/helios.zip) zu finden. Das Unterverzeichnis „smarthome“ enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien nach
+Alle notwendigen Dateien sowohl für das Plugin als auch für das Widget befinden sich in einer helios.zip Datei. Der letzte „öffentliche“ Stand ist immer [hier](www.kramkiste.net/helios.zip) zu finden. Das Unterverzeichnis „smarthome“ enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien in die gleichen Verzeichnisse unter
 
 ```bash
 /usr/local/smarthome
 ```
-kopiert werden (oder halt dorthin, wo SmartHomeNG alternativ installiert wurde).
-
-Abschließend sind noch einige Einträge in drei Konfigurationsdateien vorzunehmen.
+kopiert werden (oder halt dorthin, wo SmartHomeNG alternativ installiert wurde). Abschließend sind noch einige Einträge in drei Konfigurationsdateien vorzunehmen.
 
 ## /usr/local/smarthome/etc/plugin.conf
 
