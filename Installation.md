@@ -10,14 +10,19 @@ Beide befinden sich in einer .zip-Datei. Der letzte „öffentliche“ Stand ist
 
 ## Vorbereitende Arbeiten
 
-_(Nur für Update einer bestehenden Installation: Es wird empfohlen, das Verzeichnis /usr/local/smarthome/plugins/helios vor der Installation manuell zu leeren, da sich hier auch ein Cache-Verzeichnis des vorhandenen Plugins befindet.)_
+> Tip: (Nur für Update einer bestehenden Installation):
+> Es wird empfohlen, das Verzeichnis /usr/local/smarthome/plugins/helios
+> vor der Installation manuell zu leeren, da sich hier auch ein
+> Cache-Verzeichnis des vorhandenen Plugins befindet.
 
-Vor der Installation sollte das Betriebssystem und seine Komponenten per Kommandozeile auf den letzten Stand gebracht werden (Achtung - dies kann manchmal eine ziemliche Weile dauern):
-
-```bash
-sudo apt-get update
-sudo apt-get upgrade
-```
+> Tip: Vor der Installation sollte das Betriebssystem und seine Komponenten
+> per Kommandozeile auf den letzten Stand gebracht werden
+> (Achtung - dies kann manchmal eine ziemliche Weile dauern):
+>
+> ```bash
+> sudo apt-get update
+> sudo apt-get upgrade
+> ```
 
 Nun muss noch die Unterstützung für serielle Schnittstellen installiert werden:
 
