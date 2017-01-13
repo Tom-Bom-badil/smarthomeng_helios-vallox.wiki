@@ -11,6 +11,7 @@ Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfigur
 > vor der Installation manuell zu leeren, da sich hier auch ein
 > Cache-Verzeichnis des vorhandenen Plugins befindet.
 
+
 > Tip: Vor der Installation sollte das Betriebssystem und seine Komponenten
 > per Kommandozeile auf den letzten Stand gebracht werden
 > (Achtung - dies kann manchmal eine ziemliche Weile dauern):
