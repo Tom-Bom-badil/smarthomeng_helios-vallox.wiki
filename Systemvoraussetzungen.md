@@ -4,7 +4,7 @@ Dies ist das sozusagen das "Hauptsystem", das vom Helios/Vallox Plugin um eine s
 
 Um Daten lesen und schreiben zu können, und um Drittsysteme wie z.B. KNX anzubinden, wird ein fertig installiertes und konfiguriertes SmartHomeNG benötigt (z.B. auf einem Raspberry Pi, einem NAS oder einem Intel NUC - [Details siehe Doku von SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki/Installation)).
 
-SmartHomeNG ist ‚Open Source‘, wird von einer aktiven Entwicklergemeinde gepflegt und kostet hauptsächlich zwei Dinge: Zeit und Willen zum Lernen. [Hier](https://github.com/smarthomeNG/smarthome/wiki) sind Quellcode, Installationsanleitung und Dokumentation zu finden, [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py) das Support-Forum der Entwicklergemeinde.
+SmartHomeNG ist Open Source Software, wird von einer aktiven Entwicklergemeinde gepflegt und kostet hauptsächlich zwei Dinge: Zeit und Willen zum Lernen. [Hier](https://github.com/smarthomeNG/smarthome/wiki) sind Quellcode, Installationsanleitung und Dokumentation zu finden, [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py) das Support-Forum der Entwicklergemeinde.
 
 **Tip:** Es gibt auch ein Abbild („Image“) eines bereits fertig installierten Systems für den Raspberry Pi, das auf eine SD-Karte kopiert und mit einigen wenigen Änderungen betriebsbereit gemacht werden kann. Weitere Informationen dazu findest Du [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/979095-smarthomeng-image-file). Das Image enthält übrigens neben vielen anderen Dingen auch bereits die weiter unten genannte smartVISU.
  
@@ -18,8 +18,8 @@ Mit einem fertig installierten und konfigurierten SmartHomeNG und der RS485-Schn
 
 # smartVISU
 
-Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL auch bedienen möchte, benötigt die smartVISU. In den meisten Fällen wird diese auf dem gleichen System wie SmartHomeNG installiert. Auch diese ist Open Source, kostenlos und wird von einer aktiven Entwicklergemeinde gepflegt (überwiegend den gleichen Leuten wie bei SmartHomeNG).
+Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL auch bedienen möchte, benötigt die smartVISU. Für die smartVISU wurde eine KWL-spezifische Erweiterung („Widget“) geschrieben, die die Darstellung der Daten übernimmt.
 
-Für die smartVISU wurde ebenfalls eine Erweiterung („Widget“) geschrieben, das die Darstellung der KWL-Daten aus SmartHomeNG im Browser übernimmt.
+In den meisten Fällen wird die Visu auf dem gleichen System wie SmartHomeNG installiert.
 
-Das Projekt ist ebenfalls hier auf [hier](https://github.com/Martin-Gleiss/smartvisu/wiki) zu finden, der Support erfolgt wie bei SmartHomeNG im [KNX User Forum](https://knx-user-forum.de/forum/supportforen/smartvisu).
+Auch die smartVISU ist Open Source, kostenlos und wird von einer aktiven Entwicklergemeinde gepflegt (überwiegend den gleichen Leuten wie bei SmartHomeNG). Das Projekt ist hier auf [hier](https://github.com/Martin-Gleiss/smartvisu/wiki) zu finden, der Support erfolgt wie bei SmartHomeNG im [KNX User Forum](https://knx-user-forum.de/forum/supportforen/smartvisu).
