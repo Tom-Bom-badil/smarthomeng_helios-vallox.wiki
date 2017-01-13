@@ -38,4 +38,4 @@ Erkennbar sind die unterstützten Geräte an der Fernbedienung; diese sieht wie 
 
 Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstützt werden, da diesen die notwendige Steuerelektronik, Sensorik und der RS485-Bus fehlen (erkennbar am 4-Stufen-Schalter, der die Lüftungsstufe über verschiedene Widerstandswerte regelt). Hier gibt es aber einige Bastelprojekte im Internet, um diese Geräte zumindest rudimentär an ein Bussystem (z.B. KNX) zu bringen.
 
-Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache - ModBus TCP). Es gibt aber immer wieder Bestrebungen, ein extra Plugin für diese zu programmieren.
+Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache - ModBus TCP). Es gibt aber immer wieder Bestrebungen, ein extra Plugin für diese zu programmieren - bis jetzt ist aber leider noch keines fertig geworden.
