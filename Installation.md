@@ -146,28 +146,45 @@ Hilfestellung bietet die kurze 4-Punkte-Checkliste [hier](https://knx-user-forum
 Grundsätzlich empfiehlt es sich, vor Installation des Helios-Widgets die UZSU (Universelle Zeitschaltuhr) betriebsfertig zu haben. Weitere Informationen dazu sind hier zu finden: https://github.com/mworion/uzsu_widget.
 
 ## Installation
-Das Unterverzeichnis „smartVISU“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur (Achtung - Unix unterscheidet Groß-Kleinschreibung!). Im Normalfall müssen diese Dateien unter /var/www/smartVISU kopiert werden (oder halt dort, wo die smartVISU alternativ installiert wurde; meist liegt sie im www-root des installierten Webservers). Weitere Anpassungen sind nicht erforderlich
+
+Das Unterverzeichnis „smartVISU“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur.
+
+Im Normalfall müssen diese Dateien unter /var/www/smartVISU kopiert werden (oder halt dort, wo die smartVISU alternativ installiert wurde; meist liegt sie im www-root des installierten Webservers). Weitere Anpassungen sind nicht erforderlich
 
 ## Einbindung des Widgets in Deine Webseite
-Die Webseiten liegen üblicherweise unter /var/www/smartVISU/pages/<name>. Durch Aufruf der Visu und Auswahl des Settings-Icons im Menü oben lassen sich diese umschalten.
-Um  das widget in einer beliebigen HTML-Seite einzubinden, bitte folgende Zeilen an der gewünschten Stelle in den HTML-Code setzen:
 
-`{% import "widget_uzsu.html" as uzsu %}`
-`{% import "helios.html" as helios %}`
-`{{ helios.show_widget('EC300Pro', true, 'Kontrollierte Wohnraumlüftung') }}`
+Die Webseiten liegen üblicherweise unter /var/www/smartVISU/pages/<name>. Durch Aufruf der Visu und Auswahl des Settings-Icons im Menü oben lassen sich diese umschalten.
+
+Um  das Widget in einer beliebigen HTML-Seite einzubinden, bitte folgende Zeilen an der gewünschten Stelle in den HTML-Code setzen:
+
+```html
+{% import "widget_uzsu.html" as uzsu %}
+{% import "helios.html" as helios %}
+{{ helios.show_widget('EC300Pro', true, 'Kontrollierte Wohnraumlüftung') }}
+```
 
 Die ersten beiden Zeilen binden die Widgets für UZSU und Helios/Vallox zur Benutzung in den HTML-Code ein. Der eigentliche Aufruf erfolgt in der dritten Zeile. Folgende Parameter können beim Aufruf angegeben werden:
 
-`{{ helios.show_widget(id, use_uzsu, title) }}`
+```html
+{{ helios.show_widget(id, use_uzsu, title) }}
 
-`id		Eine in dieser HTML-Datei *eindeutige* Bezeichnung für dieses „Objekt“`
-		`(keine Leerzeichen verwenden!).`
-`use_uzsu	True / False (UZSU benutzen oder nicht?`
-`title		(Optionaler) Titel für das Fenster.`
+id		Eine in dieser HTML-Datei _eindeutige_ (!) Bezeichnung für das Widget
+		(keine Leerzeichen verwenden!).
+use_uzsu	True / False (UZSU benutzen oder nicht?
+title		(Optionaler) Titel für das Fenster.
+```
 
 ## Interne Schalter
+
 In der Datei /var/www/smartVISU/widgets/helios.html können im Kopf noch folgende Einstellungen vorgenommen werden:
-{% set debug_mode = false %}	True = Anzeige von Zusatzinformationen (für Entwickler gedacht).
-{% set documentation_mode = false %}	True = Anzeige aller Icons (für Entwickler gedacht).
-Diese Einstellungen sind eigentlich nur für die Entwickler interessant, um schnell Zugriff auf bestimmte Informationen zu haben und diese Dokumentation erstellen zu können. Bitte ändere diese Punkte nur, wenn Du weißt, was Du tust - sie verändern / verfälschen die Anzeige des Widgets.
-Da aber schon häufiger Fragen zu diesen Einträgen kamen, habe ich dies in die Doku mit aufgenommen.
+
+```html
+{% set debug_mode = false %}	      True = Anzeige von Zusatzinformationen (für Entwickler gedacht).
+{% set documentation_mode = false %}  True = Anzeige aller Icons (für Entwickler gedacht).
+```html
+
+Diese Einstellungen sind eigentlich nur für die Entwickler interessant, um schnell Zugriff auf bestimmte Informationen zu haben und diese Dokumentation erstellen zu können. 
+
+Bitte ändere diese Punkte nur, wenn Du weißt, was Du tust - sie verändern / verfälschen die Anzeige des Widgets.
+
+Da aber schon häufiger Fragen zu diesen Einträgen kamen, habe ich diese Zeilen in die Doku mit aufgenommen.
