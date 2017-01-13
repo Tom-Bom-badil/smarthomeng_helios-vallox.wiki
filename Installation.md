@@ -10,7 +10,7 @@ Beide befinden sich in einer .zip-Datei. Der letzte „öffentliche“ Stand ist
 
 ## Vorbereitende Arbeiten
 
-(Nur für Update einer bestehenden Installation: Es wird empfohlen, das Verzeichnis /usr/local/smarthome/plugins/helios vor der Installation manuell zu leeren, da sich hier auch ein Cache-Verzeichnis des vorhandenen Plugins befindet.)
+_(Nur für Update einer bestehenden Installation: Es wird empfohlen, das Verzeichnis /usr/local/smarthome/plugins/helios vor der Installation manuell zu leeren, da sich hier auch ein Cache-Verzeichnis des vorhandenen Plugins befindet.)_
 
 Vor der Installation sollte das Betriebssystem und seine Komponenten per Kommandozeile auf den letzten Stand gebracht werden (Achtung - dies kann manchmal eine ziemliche Weile dauern):
 
@@ -18,7 +18,8 @@ Vor der Installation sollte das Betriebssystem und seine Komponenten per Kommand
 `sudo apt-get upgrade`
 
 Nun muss noch die Unterstützung für serielle Schnittstellen installiert werden:
-sudo apt-get install python-serial
+
+`sudo apt-get install python-serial`
 
 ## Installation
 Das Unterverzeichnis „smarthome“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur. Im Normalfall müssen diese Dateien unter /usr/local/smarthome kopiert werden (oder halt dort, wo SmartHomeNG alternativ installiert wurde).
