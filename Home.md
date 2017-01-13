@@ -13,6 +13,8 @@ Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so ka
 
 Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
+![test](https://cloud.githubusercontent.com/assets/20954551/21942760/9c3e407c-d9ce-11e6-8897-18c34fc321a5.png)
+
 # Wie funktioniert das?
 
 Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“.
