@@ -92,9 +92,9 @@ Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu De
 [[[fWS]]]                   Dämmungsfaktor nach DIN (gedämmt=0.3, sonst 0.4)
 [[[max_airflow]]]           Wie hoch ist der maximale Volumenstrom Deiner KWL? (siehe Handbuch)
 [[[fanspeed_levels]]]       Wieviele Stufen hat die KWL (meist von 1…8, also 8) (siehe Handbuch)
-[[[airflow_per_mode]]]      fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  (siehe Handbuch)
-[[[consumption_per_mode]]]  fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch (siehe Handbuch)
 [[[preheating_consumtion]]] Stromverbrauch des Vor-/Nachheizregisters (siehe Handbuch)
+[[[consumption_per_mode]]]  fanspeed_levels + 1 (also 9) Werte für den jeweiligen Stromverbrauch (siehe Handbuch)
+[[[airflow_per_mode]]]      fanspeed_levels + 1 (also 9) Werte für den jeweiligen Volumenstrom  (siehe Handbuch)
 ```
 
 **Hinweis:** Die letzten beiden Werte und die daraus resultierenden Ergebnisse von einigen Berechnungen können immer nur Schätzungen sein. Sie werden u.a. auch vom Druckverlust der Anlage („Ventilatorkurve“, siehe Handbuch und frag Google), dem Zustand der Filter (z.B. Verschmutzung) und der Verwendung von Staub-/Hütchenfiltern auf den Abluftventilen beeinflußt.
