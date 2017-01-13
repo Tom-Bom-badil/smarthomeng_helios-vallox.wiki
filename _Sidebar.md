@@ -10,9 +10,9 @@
 * [Weitere Hinweise](https://github.com/Tom-Bom-badil/helios/wiki/Systemvoraussetzungen#weitere-hinweise)
 
 ## [Installation](https://github.com/Tom-Bom-badil/helios/wiki/Installation)
-&nbsp;&nbsp;&nbsp;[Installation von sHNG, RS485, smartVISU](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation-von-shng-rs485-smartvisu)
+* [Installation von sHNG, RS485, smartVISU](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation-von-shng-rs485-smartvisu)
 * [Installation des Plugins (SmartHomeNG)](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation-und-inbetriebnahme-des-plugins-smarthomeng)
-** [Installation](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation)
+&nbsp;&nbsp;&nbsp;&nbsp;[Installation](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation)
 * [Installation des Widgets (smartVISU)](https://github.com/Tom-Bom-badil/helios/wiki/Installation#installation-und-inbetriebnahme-des-widgets-smartvisu)
 
 
