@@ -141,6 +141,11 @@ Hilfestellung bietet die kurze 4-Punkte-Checkliste [hier](https://knx-user-forum
 
 # Installation und Inbetriebnahme des Widgets (smartVISU)
 
+> Tip:
+> Grundsätzlich empfiehlt es sich, vor Installation des Helios-Widgets
+> die UZSU (Universelle Zeitschaltuhr) betriebsfertig zu haben.
+> Weitere Informationen dazu sind [hier](https://github.com/mworion/uzsu_widget) zu finden.
+
 ## Installation
 
 Das Unterverzeichnis „smartVISU“ in der heruntergeladenen helios.zip enthält bereits die notwendige Ordnerstruktur.
