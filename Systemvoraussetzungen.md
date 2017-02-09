@@ -18,7 +18,7 @@ Mit einem fertig installierten und konfigurierten SmartHomeNG und der RS485-Schn
 
 ## Nachtrag - RS485 über LAN
 
-Mittlerweile wurde auch der erste RS485-LAN-Adapter getestet. Hierfür muss dann mittels des Befehls "socat" eine virtuelle Schnittstelle für smartHomeNG erstellt werden. Weitere Details dazu und die notwendigen Parameter für socat sind [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=1052802#post1052802) zu finden.
+Mittlerweile wurde auch der erste RS485-LAN-Adapter getestet. Hierfür muss dann mittels des Befehls "socat" eine virtuelle Schnittstelle für smartHomeNG erstellt werden. Weitere Details dazu und die notwendigen Parameter für socat sind [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=1052802#post1052802) zu finden. Ich persönlich finde diese Variante sehr praktisch - man benötigt keinen USB-Adapter mehr, der Raspberry Pi muss nicht direkt an der KWL verbaut sein (evtl spart man daurch sogar einen), und man bekommt seine Daten über das Netzwerk geliefert.
 
 # smartVISU
 
