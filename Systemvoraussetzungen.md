@@ -16,6 +16,10 @@ Die Kommunikation über RS485 geschieht grundsätzlich über 2 Drähte; der Ansc
 
 Mit einem fertig installierten und konfigurierten SmartHomeNG und der RS485-Schnittstelle können bereits Daten gelesen, geschrieben und an Drittsysteme wie z.B. KNX weitergegeben werden.
 
+## Nachtrag - RS485 über LAN
+
+Mittlerweile wurde auch der erste RS485-LAN-Adapter getestet. Hierfür muss dann mittels des Befehls "socat" eine virtuelle Schnittstelle für smartHomeNG erstellt werden. Weitere Details dazu und die notwendigen Parameter für socat sind [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=1052802#post1052802) zu finden.
+
 # smartVISU
 
 Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL auch bedienen möchte, benötigt die smartVISU. Für die smartVISU wurde eine KWL-spezifische Erweiterung („Widget“) geschrieben, die die Darstellung der Daten übernimmt.
