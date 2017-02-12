@@ -25,5 +25,5 @@
 <br/>&nbsp;[- Troubleshooting](https://github.com/Tom-Bom-badil/helios/wiki/Installation#troubleshooting-1)
 
 ## [Anwender-Doku](https://github.com/Tom-Bom-badil/helios/wiki/Anwenderdokumentation)
-* (todo)
+*ToDo
 *[FAQ](https://github.com/Tom-Bom-badil/helios/wiki/FAQ)
