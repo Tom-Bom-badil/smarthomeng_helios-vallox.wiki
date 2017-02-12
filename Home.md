@@ -58,7 +58,7 @@ Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstütz
 
 Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache - ModBus TCP). Es gibt aber immer wieder Bestrebungen, ein extra Plugin für diese zu programmieren - bis jetzt ist aber leider noch keines fertig geworden.
 
-# Kann ich Plugin und Widget selbst anpassen/erweitern?
+# Kann ich das Plugin/Widget anpassen/erweitern?
 
 smartHomeNG ist in der Programmiersprache Python geschrieben, die smartVISU verwendet für die Erstellung der Anzeige grundsätzlich erst einmal HTML und im Hintergrund php (erweitert durch die Template-Engine TWIG) und jQuery.
 
