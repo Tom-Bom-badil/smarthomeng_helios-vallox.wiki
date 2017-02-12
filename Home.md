@@ -2,7 +2,9 @@
 
 Ziel ist das Lesen, Schreiben und Visualisieren von Daten einer Kontrollierten Wohnraumlüftung (KWL) der Firmen Helios und Vallox im Browser, sowie die Einstellung und Schaltung von Parametern.
 
+<div style="text-align:center">
 ![screenshot1](https://cloud.githubusercontent.com/assets/20954551/22860947/aafef214-f10c-11e6-833a-57e4836718fe.png)
+</div>
 
 Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unterstützten Geräte weder eine App noch ein Web-Interface; dafür sind sie nie gebaut worden.
 
