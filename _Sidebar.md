@@ -26,3 +26,4 @@
 
 ## [Anwender-Doku](https://github.com/Tom-Bom-badil/helios/wiki/Anwenderdokumentation)
 (todo)
+<br/>&nbsp;[- FAQ](https://github.com/Tom-Bom-badil/helios/wiki/FAQ)
