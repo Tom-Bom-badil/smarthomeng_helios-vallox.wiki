@@ -13,17 +13,19 @@ Das Projekt besteht aus 2 Teilen:
 
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
+Das folgende Bild zeigt einige der Statusanzeigen, die die Software im Einsatz liefert:
+
 ![screenshot2](https://cloud.githubusercontent.com/assets/20954551/22860976/6984aa08-f10d-11e6-887f-9e6898c1b31f.png)
 
-Dieses Bild zeigt verschiedenen Informationen, die die Software im Einsatz liefert - die roten Icons werden nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
+Die roten Icons werden nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
 
 Natürlich ist auch eine Aufzeichnung und Darstellung er Betriebsdaten möglich:
 
-![test2](https://cloud.githubusercontent.com/assets/20954551/21944689/d25506ba-d9d7-11e6-8cc4-66316f7ea409.png)
+![scrfeenshot3](https://cloud.githubusercontent.com/assets/20954551/21944689/d25506ba-d9d7-11e6-8cc4-66316f7ea409.png)
 
 Auch eine neue "Wochenschaltuhr" wurde implementiert, da das Original auf dem Bedienteil einfach nur 'grausam' zu bedienen ist:
 
-![test5](https://cloud.githubusercontent.com/assets/20954551/21944947/f85f9c2a-d9d8-11e6-80a9-56ad65142278.png)
+![screenshot4](https://cloud.githubusercontent.com/assets/20954551/21944947/f85f9c2a-d9d8-11e6-80a9-56ad65142278.png)
 
 Und vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche, Vergleich der aktuellen Luftaustauschrate mit den DIN-Anforderungen usw.
 
