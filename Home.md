@@ -4,7 +4,7 @@ Ziel ist das Lesen, Schreiben und Visualisieren von Daten einer Kontrollierten W
 
 <p align="center">
 
-![screenshot1](https://cloud.githubusercontent.com/assets/20954551/22860947/aafef214-f10c-11e6-833a-57e4836718fe.png)
+<img src="https://cloud.githubusercontent.com/assets/20954551/22860947/aafef214-f10c-11e6-833a-57e4836718fe.png">
 
 </p>
 
