@@ -16,7 +16,9 @@ Eine Möglichkeit, dieses Verhalten zu umgehen, wurde bis dato nicht gefunden. V
 
 ## Differenzen in Effizienz und Wärmebilanz
 
-Ganz wichtig in diesem Zusammenhang: Man sollte auf keinen Fall thermische Energie mit elektrischer Energie gleichsetzen. 300 W Verlustwärme entsprechen vor allem kostentechnisch nicht einem elektrischen 300W Heizkörper, mit dem ich die freie Natur heize. Im allgemeinen wird von einem Faktor 4:1 ... 3:1 zwischen thermischer und elektrischer Energie ausgegangen. Dazu gibt es viele Artikel, einfach mal Googlen - z.B. [diesen hier](http://blog.paradigma.de/kilowattstunde-ist-nicht-gleich-kilowattstunde/), in dem errechnet wird, dass 1½ Tafeln Schokolade ~1kWh entsprechen - oder viele andere wie [diesen hier](http://www.biosensor-physik.de/energie/kilowattstunde.htm). Ansonsten einfach mal die letzte Energie- mit der letzten Heizkostenabrechnung vergleichen - auch dort sieht man den Unterschied von kWh zu kWh ...
+> Ganz wichtig in diesem Zusammenhang: Man sollte auf keinen Fall thermische Energie mit elektrischer Energie gleichsetzen. 300 W Verlustwärme entsprechen vor allem kostentechnisch nicht einem elektrischen 300W Heizkörper, mit dem ich die freie Natur heize. Im allgemeinen wird von einem Faktor 4:1 ... 3:1 zwischen thermischer und elektrischer Energie ausgegangen.
+> Dazu gibt es viele Artikel, einfach mal Googlen - z.B. [diesen hier](http://blog.paradigma.de/kilowattstunde-ist-nicht-gleich-kilowattstunde/), in dem errechnet wird, dass 1½ Tafeln Schokolade ~1kWh entsprechen - oder viele andere wie [diesen hier](http://www.biosensor-physik.de/energie/kilowattstunde.htm).
+> Ansonsten einfach mal die letzte Energie- mit der letzten Heizkostenabrechnung vergleichen - auch dort sieht man den Unterschied von kWh zu kWh ...
 
 Nun zum Thema:
 
