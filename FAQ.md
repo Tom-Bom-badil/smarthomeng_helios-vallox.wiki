@@ -10,6 +10,10 @@ Somit geht die Fernbedienung beim Einschalten immer davon aus, dass die Anlage n
 
 Eine Möglichkeit, dieses Verhalten zu umgehen, wurde bis dato nicht gefunden. Vermutlich gibt es aber eine - denn es sind auch mehrere Original-Fernbedienungen am Bus möglich, die sicherlich nicht alle von Hand einzeln eingeschaltet werden müssen. Sollte jemand über 2 FB's verfügen - bitte melden, ich wäre sehr an einem Log des RS485 interessiert!
 
+## Volumenströme
+
+(Verschmutzte Filter)
+
 ## Differenzen in Effizienz und Wärmebilanz
 
 Wiedergewonnene Energie + Verlorene Energie = Entzogene Energie (oder in anderen Worten: Zuluft + Fortluft = Abluft).
@@ -27,14 +31,9 @@ Die für die Energiemengen verwendeten Formeln berücksichtigen weiterhin nicht 
 
 Wer das etwas mehr in 'Physiksprech' lesen möchte:
 
-* Die Energiemengen werden verallgemeinert derzeit nach folgender physikalischen Formel berechnet: Q = V • ρ • c • ΔT.
-* Die tatsächlichen Volumina V ergeben sich aus der Einmessung der Anlage oder entsprechenden Hochrechnungen (beides ungenau und von Anlage zu Anlage verschieden) und werden stark vom Verschmutzungsgrad der Filter beeinflusst.
-* 
+* Die Energiemengen werden verallgemeinert nach folgender physikalischen Formel berechnet: Q = V • ρ • c • ΔT.
+* Die tatsächlichen Volumina V ergeben sich aus der Einmessung der Anlage oder entsprechenden Hochrechnungen (beides ungenau und von Anlage zu Anlage verschieden) und werden stark (!) vom Verschmutzungsgrad der Filter beeinflusst.
+* Abweichungen in ΔT ergeben sich u.a. aus den Sensorgenauigkeiten.
+* Die isobare spezifische Wärmekapazität c der Luft  wird derzeit mit 1,005 angenommen (Luft bei tNORM=0°C und ρNORM=1013,25 mbar). Eine ensprechende Umrechungsformel t-->c habe ich natürlich, und die tatsächliche Luftdichte ρ kann man sicherlich auch irgendwie von Wetterdiensten ermitteln oder selbst messen, so etwas muss aber noch eingearbeitet werden.
 
-
-
-
-
-## Volumenströme
-
-- Verschmutzte Filter
+Ergo: Bitte alle Energiewerte als ca.-Werte verstehen - eine 100% genaue Angabe ist praktisch nicht möglich.
