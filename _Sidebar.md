@@ -2,6 +2,7 @@
 * [Wozu dieses Projekt?](https://github.com/Tom-Bom-badil/helios/wiki#wozu-dieses-projekt)
 * [Wie funktioniert das?](https://github.com/Tom-Bom-badil/helios/wiki#wie-funktioniert-das)
 * [Unterstützte KWL-Typen](https://github.com/Tom-Bom-badil/helios/wiki#unterst%C3%BCtzte-kwl-typen)
+* [](https://github.com/Tom-Bom-badil/helios/wiki#kann-ich-das-pluginwidget-erweitern)
 
 ## [Systemvoraussetzungen](https://github.com/Tom-Bom-badil/helios/wiki/Systemvoraussetzungen)
 * [SmartHomeNG](https://github.com/Tom-Bom-badil/helios/wiki/Systemvoraussetzungen#smarthomeng)
