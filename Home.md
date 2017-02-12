@@ -15,7 +15,7 @@ Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so ka
 
 Das folgende Bild zeigt einige der Statusanzeigen, die die Software im Einsatz liefert:
 
-![screenshot2](https://cloud.githubusercontent.com/assets/20954551/22860976/6984aa08-f10d-11e6-887f-9e6898c1b31f.png)
+<p align="center"><img src="https://cloud.githubusercontent.com/assets/20954551/22860976/6984aa08-f10d-11e6-887f-9e6898c1b31f.png"></p>
 
 Die roten Icons werden nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
 
