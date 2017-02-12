@@ -17,7 +17,7 @@ Eine Möglichkeit, dieses Verhalten zu umgehen, wurde bis dato nicht gefunden. V
 ## Differenzen in Effizienz und Wärmebilanz
 
 Wiedergewonnene Energie + Verlorene Energie = Entzogene Energie (oder in anderen Worten: Zuluft + Fortluft = Abluft).
-Gewonnene Energie : Gesamtenergie = Wirkungsgrad.
+Gewonnene Energie geteilt durch Gesamtenergie = Wirkungsgrad.
 
 So die Theorie.
 
