@@ -49,8 +49,8 @@ Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU
 
 Zur Zeit werden folgende Anlagen unterstützt:
 
-* Helios EC x00 Pro („altes“ Modell vor 2014)
-* Vallox xx SE (getestet: Vallox 90SE, 910SE)
+* Helios EC x00 Pro („altes“ Modell vor 2014; getestet: EC300Pro)
+* Vallox xx SE (getestet: 90SE, 910SE)
 
 Erkennbar sind die unterstützten Geräte an der Fernbedienung; diese sieht wie [hier abgebildet](https://shop.strato.de/WebRoot/Store11/Shops/219750/47C5/A3C6/79BF/8402/7A17/C0A8/28B9/AED0/KWL300Fernbedienung.jpg) aus.
 
