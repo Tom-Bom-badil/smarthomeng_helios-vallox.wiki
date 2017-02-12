@@ -58,8 +58,10 @@ Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstütz
 
 Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache - ModBus TCP). Es gibt aber immer wieder Bestrebungen, ein extra Plugin für diese zu programmieren - bis jetzt ist aber leider noch keines fertig geworden.
 
-# Kann ich das Plugin/Widget anpassen/erweitern?
+# Kann ich das Plugin/Widget erweitern?
 
 smartHomeNG ist in der Programmiersprache Python geschrieben, die smartVISU verwendet für die Erstellung der Anzeige grundsätzlich erst einmal HTML und im Hintergrund php (erweitert durch die Template-Engine TWIG) und jQuery.
 
-Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten der KWL natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren. Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der oben genannten Programmiersprachen vorausgesetzt ...
+Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten der KWL natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren.
+
+Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der oben genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Anpassungen ja auch für andere Nutzer interessant ...
