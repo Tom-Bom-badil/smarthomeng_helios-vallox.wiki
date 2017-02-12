@@ -17,7 +17,9 @@ Eine Möglichkeit, dieses Verhalten zu umgehen, wurde bis dato nicht gefunden. V
 ## Differenzen in Effizienz und Wärmebilanz
 
 Wiedergewonnene Energie + Verlorene Energie = Entzogene Energie (oder in anderen Worten: Zuluft + Fortluft = Abluft).
-Gewonnene Energie : Gesamtenergie = Wirkungsgrad. So die Theorie.
+Gewonnene Energie : Gesamtenergie = Wirkungsgrad.
+
+So die Theorie.
 
 Leider hat die Praxis gezeigt, dass in den vom Plugin berechneten Zahlen durchaus Differenzen auftreten können. Es wird dabei nicht die geltende Physik außer Kraft gesetzt, sondern dem Prinzip '$hit in, $hit out' gefolgt (Toleranzen und Messungenauigkeiten). Die Ursachen dafür sind vielfältiger Natur, z.B.:
 
