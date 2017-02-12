@@ -60,8 +60,8 @@ Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese z
 
 # Kann ich das Plugin/Widget erweitern?
 
-smartHomeNG ist in der Programmiersprache Python geschrieben, die smartVISU verwendet für die Erstellung der Anzeige grundsätzlich erst einmal HTML und im Hintergrund php (erweitert durch die Template-Engine TWIG) und jQuery.
+smartHomeNG ist in der Programmiersprache Python geschrieben. Die smartVISU verwendet grundsätzlich erst einmal HTML, und im Hintergrund php (erweitert durch die Template-Engine TWIG) und jQuery.
 
 Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten der KWL natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren.
 
-Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der oben genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Anpassungen ja auch für andere Nutzer interessant ...
+Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der oben genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Änderungen ja auch für andere Nutzer interessant ...
