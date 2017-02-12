@@ -8,8 +8,8 @@ Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unt
 
 Das Projekt besteht aus 2 Teilen:
 
-* einer Erweiterung für [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zur Datenanbindung („Plugin“),
-* einer Erweiterung für die [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zur Darstellung im Browserfenster („Widget“).
+* einer Erweiterung für das kostenlose Programm [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Schreiben von Daten („Plugin“),
+* einer Erweiterung für die kostenlose [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).
 
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
@@ -29,19 +29,19 @@ Auch eine neue "Wochenschaltuhr" wurde integriert, da das Original auf dem Bedie
 
 Und vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche, Vergleich der aktuellen Luftaustauschrate mit den DIN-Anforderungen usw.
 
-Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
+Plugin und Widget sind keine kommerziellen Produkte, sondern ein Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
 # Wie funktioniert das?
 
 Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“.
 
-Das Plugin simuliert eine zusätzliche Fernbedienung und kann mittels vordefinierter Befehle KWL-Daten anfordern und senden. Die Daten werden in SmartHomeNG in sogenannten „Items“ gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
+Das Plugin simuliert eine zusätzliche Fernbedienung und kann mittels vordefinierter Befehle KWL-Daten anfordern und senden. Die Daten werden in SmartHomeNG in sogenannten „Items“ (vergleichbar mit Variablen) gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
 
 Über eine Standard-Schnittstelle übergibt SmartHomeNG Daten an die smartVISU zur Anzeige.
 
-Für die KWL wurde diese Visu um ein zusätzliches "Widget" (vordefinierter Code und Layout) erweitert. Somit lässt sich mit einer einzigen HTML-Zeile die komplette KWL-Visualisierung an beliebiger Stelle in die Visu integrieren.
+Diese wird um ein zusätzliches "Widget" (vordefinierter Code und Layout) erweitert. Somit lässt sich mit einer einzigen HTML-Zeile die komplette KWL-Visualisierung an beliebiger Stelle in Deine Visu integrieren.
 
-Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU eine Echtzeit-Verbindung zum Endgerät her, so dass die angezeigten Werte auch ohne Refresh („F5“) im Browser aktualisiert werden.
+Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU eine Echtzeit-Verbindung zum Endgerät her, so dass die angezeigten Werte auch ohne Refresh („F5“) im Browser jederzeit aktuell sind.
 
 <Bild>
 
@@ -57,3 +57,9 @@ Erkennbar sind die unterstützten Geräte an der Fernbedienung; diese sieht wie 
 Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstützt werden, da diesen die notwendige Steuerelektronik, Sensorik und der RS485-Bus fehlen (erkennbar am 4-Stufen-Schalter, der die Lüftungsstufe über verschiedene Widerstandswerte regelt). Hier gibt es aber einige Bastelprojekte im Internet, um diese Geräte zumindest rudimentär an ein Bussystem (z.B. KNX) zu bringen.
 
 Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache - ModBus TCP). Es gibt aber immer wieder Bestrebungen, ein extra Plugin für diese zu programmieren - bis jetzt ist aber leider noch keines fertig geworden.
+
+# Kann ich Plugin und Widget selbst anpassen/erweitern?
+
+smartHomeNG ist in der Programmiersprache Python geschrieben, die smartVISU verwendet für die Erstellung der Anzeige grundsätzlich erst einmal HTML und im Hintergrund php (erweitert durch die Template-Engine TWIG) und jQuery.
+
+Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten der KWL natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren. Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der oben genannten Programmiersprachen vorausgesetzt ...
