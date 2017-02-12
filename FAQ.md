@@ -1,0 +1,40 @@
+# Regelmäßig gestellte Fragen
+
+## Fernbedienung bleibt aus
+
+Effekt: Wird die KWL über smartHomeNG aus- und dann wieder eingeschaltet, so kehrt sie zwar zur zuletzt eigestellten Stufe zurück, aber die Fernbedienung bleibt dunkel. Sobald die Fernbedienung nachträglich von Hand eingeschaltet wird, wird die KWL unabhängig von der aktuellen Stufe ebenfalls auf den "Einschaltzustand" (=niedrigste Stufe) zurückgestellt.
+
+Dies ist der einzige Wermutstropfen im smartHomeNG-Plugin. Die Steuerung der KWL wurde vom Hersteller so konzipiert, dass die Bedienung ausschließlich über die Fernbedienung erfolgt. Andere Bedienungsmöglichkeiten 'kennt' die Anlage nicht, und nimmt somit auch darauf keine Rücksicht. Weiterhin ist in die Firmware der Fernbedienung fest einprogrammiert, dass die KWL nach dem Einschalten erst einmal auf unterster Stufe läuft.
+
+Somit geht die Fernbedienung beim Einschalten immer davon aus, dass die Anlage noch nicht läuft und sendet den 'Einschalten'-Befehl, Gefolgt vom 'Niedrigste Stufe'-Befehl.
+
+Eine Möglichkeit, dieses Verhalten zu umgehen, wurde bis dato nicht gefunden. Vermutlich gibt es aber eine - denn es sind auch mehrere Original-Fernbedienungen am Bus möglich, die sicherlich nicht alle von Hand einzeln eingeschaltet werden müssen. Sollte jemand über 2 FB's verfügen - bitte melden, ich wäre sehr an einem Log des RS485 interessiert!
+
+## Differenzen in Effizienz und Wärmebilanz
+
+Wiedergewonnene Energie + Verlorene Energie = Entzogene Energie (oder in anderen Worten: Zuluft + Fortluft = Abluft).
+Gewonnene Energie : Gesamtenergie = Wirkungsgrad. So die Theorie.
+
+Leider hat die Praxis gezeigt, dass in den vom Plugin berechneten Zahlen durchaus Differenzen auftreten können. Es wird dabei nicht die geltende Physik außer Kraft gesetzt, sondern dem Prinzip '$hit in, $hit out' gefolgt (Toleranzen und Messungenauigkeiten). Die Ursachen dafür sind vielfältiger Natur, z.B.:
+
+* Toleranzen der Sensoren von jeweils ± 1°C,
+* Verfälschung durch Raumwärme um das Gerät herum,
+* falsche Annahme von Volumenströmen (Filter! (siehe dort)),
+* nur langsames Aufheizen/Abkühlen von einzelnen Anlagenteilen (besonders bei Frost),
+* nicht 100% schließende Bypassklappe.
+
+Die für die Energiemengen verwendeten Formeln berücksichtigen weiterhin nicht den Effekt der Enthalpie der einzelnen Luftströme (vereinfacht gesagt: Luftfeuchtigkeit). Es wird von trockener Luft an allen Meßpunkten bei einem Luftdruck auf Höhe des Meeresspiegels ausgegangen.
+
+Wer das etwas mehr in 'Physiksprech' lesen möchte:
+
+* Die Energiemengen werden verallgemeinert derzeit nach folgender physikalischen Formel berechnet: Q = V • ρ • c • ΔT.
+* Die tatsächlichen Volumina V ergeben sich aus der Einmessung der Anlage oder entsprechenden Hochrechnungen (beides ungenau und von Anlage zu Anlage verschieden) und werden stark vom Verschmutzungsgrad der Filter beeinflusst.
+* 
+
+
+
+
+
+## Volumenströme
+
+- Verschmutzte Filter
