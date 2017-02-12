@@ -23,7 +23,7 @@ Natürlich ist auch eine Aufzeichnung und Darstellung er Betriebsdaten möglich:
 
 ![scrfeenshot3](https://cloud.githubusercontent.com/assets/20954551/21944689/d25506ba-d9d7-11e6-8cc4-66316f7ea409.png)
 
-Auch eine neue "Wochenschaltuhr" wurde implementiert, da das Original auf dem Bedienteil einfach nur 'grausam' zu bedienen ist:
+Auch eine neue "Wochenschaltuhr" wurde integriert, da das Original auf dem Bedienteil einfach nur 'grausam' zu bedienen ist:
 
 ![screenshot4](https://cloud.githubusercontent.com/assets/20954551/21944947/f85f9c2a-d9d8-11e6-80a9-56ad65142278.png)
 
