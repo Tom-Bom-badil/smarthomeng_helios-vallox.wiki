@@ -11,8 +11,6 @@ Das Projekt besteht aus 2 Teilen:
 
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
-Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
-
 ![screenshot](https://cloud.githubusercontent.com/assets/20954551/22860947/aafef214-f10c-11e6-833a-57e4836718fe.png)
 
 Das obere Bild zeigt die Software im Einsatz - die roten Icons werden nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
@@ -26,6 +24,8 @@ Auch eine neue "Wochenschaltuhr" wurde implementiert, da das Original auf dem Be
 ![test5](https://cloud.githubusercontent.com/assets/20954551/21944947/f85f9c2a-d9d8-11e6-80a9-56ad65142278.png)
 
 Und vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche, Vergleich der aktuellen Luftaustauschrate mit den DIN-Anforderungen usw.
+
+Plugin und Widget sind keine kommerziellen Produkte, sondern ein kostenfreies Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
 # Wie funktioniert das?
 
