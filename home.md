@@ -1,4 +1,4 @@
-# Wozu dieses Projekt?
+# Wozu dieses Projekt? (Seite noch im Aufbau)
 
 Ziel ist das Lesen, Schreiben und Visualisieren von Daten von Kontrollierten Wohnraumlüftungen (KWL) der Firmen Helios und Vallox im Browser sowie die Einstellung und Schaltung von deren Parametern:
 
