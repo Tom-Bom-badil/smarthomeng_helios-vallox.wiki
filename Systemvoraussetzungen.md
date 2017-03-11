@@ -6,7 +6,8 @@ Um Daten lesen und schreiben zu können, und um Drittsysteme wie z.B. KNX anzubi
 
 SmartHomeNG ist Open Source Software, wird von einer aktiven Entwicklergemeinde gepflegt und kostet hauptsächlich zwei Dinge: Zeit und Willen zum Lernen. [Hier](https://github.com/smarthomeNG/smarthome/wiki) sind Quellcode, Anleitung und Dokumentation zu finden, [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py) das Supportforum der Entwicklergemeinde.
 
-> Tip: Es gibt auch ein Abbild („Image“) eines bereits fertig installierten Systems für den Raspberry Pi, das auf eine SD-Karte kopiert und mit einigen wenigen Änderungen betriebsbereit gemacht werden kann. Weitere Informationen dazu findest Du [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/979095-smarthomeng-image-file). Das Image enthält übrigens neben vielen anderen Dingen auch bereits die weiter unten genannte smartVISU.
+> Tip: Es gibt auch ein Abbild („Image“) eines bereits fertig installierten Systems für den Raspberry Pi, das auf eine SD-Karte kopiert und mit einigen wenigen Änderungen sehr schnell betriebsbereit gemacht werden kann.
+> Weitere Informationen dazu findest Du [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/979095-smarthomeng-image-file). Das Image enthält übrigens neben vielen anderen Dingen auch bereits die weiter unten genannte smartVISU.
  
 # RS485-Schnittstelle
 
