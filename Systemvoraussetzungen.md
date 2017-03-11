@@ -16,8 +16,8 @@ Die Kommunikation über RS485 geschieht grundsätzlich über 2 Drähte; der Ansc
 
 Mit einem installierten und konfigurierten SmartHomeNG und der RS485-Schnittstelle können bereits Daten gelesen, geschrieben und an Drittsysteme wie z.B. KNX weitergegeben werden.
 
-> **Nachtrag - RS485 über LAN:** Mittlerweile wurde auch der erste RS485-LAN-Adapter getestet. Hierfür muß mittels des Befehls "socat" eine virtuelle Schnittstelle für smartHomeNG erstellt werden. Weitere Details dazu und die notwendigen Parameter für socat sind [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=1052802#post1052802) zu finden.<br/><br/>
-> Ich persönlich finde diese Variante sehr praktisch - man benötigt keinen USB-Adapter mehr, der Raspberry Pi muss nicht direkt an der KWL verbaut sein (evtl. wird sogar ein 'extra' Pi für die KWL eingespart), und man bekommt seine Daten über das Netzwerk geliefert.
+> **Nachtrag - RS485 über LAN:** Mittlerweile wurde auch der erste [RS485-LAN-Adapter](https://www.amazon.de/USR-TCP232-310-serielle-RS485-zu-Ethernet-TCP-IP-Server-Built/dp/B01B7HG9XG/ref=pd_sbs_23_2?_encoding=UTF8&psc=1&refRID=ZTYP37V47N1704921MFD) getestet. Hierfür muß mittels des Befehls "socat" eine virtuelle Schnittstelle für smartHomeNG erstellt werden. Weitere Details dazu und die notwendigen Parameter für socat sind [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=1052802#post1052802) zu finden.<br/><br/>
+> Ich persönlich finde diese Variante sehr praktisch - man benötigt keinen USB-Adapter mehr, der Rechner muss nicht mehr direkt an der KWL verbaut sein (evtl. wird sogar ein 'extra' Pi für die KWL eingespart), und man bekommt seine Daten überallhin per Netzwerk geliefert.
 
 # smartVISU
 
