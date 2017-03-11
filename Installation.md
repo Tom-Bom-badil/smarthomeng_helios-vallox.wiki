@@ -43,13 +43,13 @@ Alle notwendigen Dateien sowohl für das Plugin als auch für das Widget befinde
 ```
 kopiert werden (oder halt dorthin, wo SmartHomeNG alternativ installiert wurde). Abschließend sind noch einige Einträge in drei Konfigurationsdateien vorzunehmen.
 
-## /usr/local/smarthome/etc/plugin.conf
+## /usr/local/smarthome/etc/plugin.conf bearbeiten
 
 Bitte die folgenden Zeilen hinzufügen:
 
 ```python
 [helios]
-    class_name = helios
+    class_name = Helios
     class_path = plugins.helios
     tty = /dev/ttyUSB0               # put your serial port here (usually /dev/ttyUSB0 or /dev/ttyAMA0)
     cycle = 60                       # update interval in seconds; ex-default: 300
@@ -76,7 +76,7 @@ Den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen
 
 > Und: Ist der RS485-Bus noch nicht angeschlossen, wird natürlich auch nichts empfangen. ;-)
 
-## /usr/local/smarthome/etc/logic.conf
+## /usr/local/smarthome/etc/logic.conf bearbeiten
 
 Bitte die folgenden Zeilen hinzufügen:
 
@@ -90,7 +90,7 @@ Bitte die folgenden Zeilen hinzufügen:
     watch_item = ventilation.booster_mode.logics.switch
 ```
 
-## /usr/local/smarthome/items/helios.conf
+## /usr/local/smarthome/items/helios.conf bearbeiten
 
 Um korrekte Werte anzeigen zu können, benötigt das Plugin einige Angaben zu Deinem Haus und Deiner Anlage. Hierzu die Datei öffnen und im Abschnitt [[ settings ]] den Eintrag "value =" für folgende Werte bearbeiten:
 
