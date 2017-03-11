@@ -8,8 +8,8 @@ Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unt
 
 Das Projekt besteht aus 2 Teilen:
 
-* einer Erweiterung für das kostenlose Programm [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Schreiben von Daten („Plugin“),
-* einer Erweiterung für die kostenlose [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).
+* einer Erweiterung [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Schreiben von Daten („Plugin“),
+* einer Erweiterung für die [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).
 
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
