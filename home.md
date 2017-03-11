@@ -2,7 +2,7 @@
 
 Ziel ist das Lesen, Schreiben und Visualisieren von Daten von Wohnraumlüftungen (KWL's) der Firmen Helios und Vallox im Browser sowie die Einstellung und Schaltung von deren Parametern.
 
-Weiterhin wird die Anbindung dieser Anlagen an Bussysteme wie z.B. KNX ermöglicht, ohne dass dafür die mehrere hundert Euro teuren KNX-Module erforderlich wären:
+Weiterhin wird die Anbindung dieser Anlagen an Bussysteme wie z.B. KNX ermöglicht, ohne dass dafür die mehrere hundert Euro teuren, anlagenspezifischen KNX-Module erforderlich wären:
 
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/20954551/22860947/aafef214-f10c-11e6-833a-57e4836718fe.png"></p>
 
