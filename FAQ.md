@@ -20,7 +20,7 @@ Eine Möglichkeit, dieses Verhalten zu umgehen, wurde bis dato nicht gefunden. V
 > Dazu gibt es viele Artikel, einfach mal Googlen, z.B. [diesen hier](http://blog.paradigma.de/kilowattstunde-ist-nicht-gleich-kilowattstunde/), in dem errechnet wird, dass 1½ Tafeln Schokolade ~1kWh entsprechen (wie viele Tafeln Schokolade müsstest Du also kaufen, um nicht mehr heizen zu müssen? ;-) )? Oder viele andere wie [diesen hier](http://www.biosensor-physik.de/energie/kilowattstunde.htm).<br/><br/>
 > Ansonsten einfach mal die eigene letzte Strom- mit der letzten Heizkostenabrechnung vergleichen - auch dort sieht man den Unterschied von kWh zu kWh ...
 
-Gewonnene Energie + Verlorene Energie = dem Prozess am Anfang zugeführte Energie (oder in anderen Worten: Zuluft + Fortluft = Abluft). Gewonnene Energie geteilt durch die zugeführte Energie = Wirkungsgrad.
+Gewonnene Energie + Verlorene Energie = zugeführte Energie<br/>(oder in anderen Worten: Zuluft + Fortluft = Abluft).<br/> Gewonnene Energie geteilt durch zugeführte Energie = Wirkungsgrad.
 
 Soweit die Theorie.
 
