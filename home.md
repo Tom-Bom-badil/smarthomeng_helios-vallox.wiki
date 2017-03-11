@@ -2,7 +2,7 @@
 
 Ziel ist das Lesen, Schreiben und Visualisieren von Daten von Wohnraumlüftungen (KWL's) der Firmen Helios und Vallox im Browser sowie die Einstellung und Schaltung von deren Parametern.
 
-Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unterstützten Geräte weder eine App noch ein Web-Interface; dafür sind sie nie gebaut worden. Sie sind sozusagen ziemlich 'un-smart'.
+Im Gegensatz zu den neueren Modellen der Hersteller gibt es für die hier unterstützten Geräte keine App und kein Web-Interface; dafür sind sie nie gebaut worden. Sie sind sozusagen 'un-smart'.
 
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
