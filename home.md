@@ -10,7 +10,7 @@ Weiterhin wird die Anbindung dieser Anlagen an Bussysteme wie z.B. KNX ermöglic
 
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/20954551/22860947/aafef214-f10c-11e6-833a-57e4836718fe.png"></p>
 
-Das folgende Bild zeigt einige der Statusanzeigen, die die Software im Einsatz zusätzlich liefern kann:
+Das folgende Bild zeigt einige der Statusanzeigen, die die Software im Einsatz zusätzlich liefert:
 
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/20954551/22860976/6984aa08-f10d-11e6-887f-9e6898c1b31f.png"></p>
 
