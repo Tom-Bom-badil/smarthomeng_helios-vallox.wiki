@@ -8,7 +8,7 @@ Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfigur
 >
 > * Weiterhin wird ein Programm benötigt , um eine Kommandozeile auf dem System öffnen zu können, auf dem SmartHomeNG installiert ist. [Putty](http://www.putty.org/) ist hier der Quasi-Standard.
 >
-> * Und last but not least – auch ein guter Editor sollte auf dem PC installiert sein, da das Standardprogramm „Notepad“ Unix-Dateien nicht vernünftig bearbeiten kann. Hier empfiehlt sich [Notepad++](https://notepad-plus-plus.org/) (zur Benutzung: Datei anklicken, rechte Maustaste, Öffnen mit, Notepad++).
+> * Und last but not least – auch ein guter Editor sollte auf dem PC installiert sein, da das Standardprogramm „Notepad“ Unix-Dateien nicht vernünftig bearbeiten kann. Hier empfiehlt sich [Notepad++](https://notepad-plus-plus.org/) (Rechtsklick auf die Datei, Öffnen mit, Notepad++).
 
 # Installation und Inbetriebnahme des Plugins (SmartHomeNG)
 
