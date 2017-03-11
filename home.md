@@ -10,21 +10,21 @@ Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unt
 
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
-Das folgende Bild zeigt einige der Statusanzeigen, die die Software im Einsatz liefert:
+Das folgende Bild zeigt einige der Statusanzeigen, die die Software im Einsatz liefern kann:
 
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/20954551/22860976/6984aa08-f10d-11e6-887f-9e6898c1b31f.png"></p>
 
-Die roten Icons werden nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
+Die roten Icons werden natürlich nur angezeigt, wenn auch tatsächlich eine Warnung vorliegt, z.B. Filterwechsel, Abschaltung des Lüftermotors zum Frostschutz oder Anlagenfehler.
 
-Natürlich ist auch eine Aufzeichnung und Darstellung er Betriebsdaten möglich:
+Ebenfalls ist eine Aufzeichnung und Darstellung der Betriebsdaten möglich:
 
 ![scrfeenshot3](https://cloud.githubusercontent.com/assets/20954551/21944689/d25506ba-d9d7-11e6-8cc4-66316f7ea409.png)
 
-Auch eine neue "Wochenschaltuhr" wurde integriert, da das Original auf dem Bedienteil einfach nur 'grausam' zu bedienen ist:
+Auch eine neue "Wochenschaltuhr" wurde integriert, da das Original auf dem Bedienteil einfach nur 'grausam' und umständlich zu bedienen ist:
 
 ![screenshot4](https://cloud.githubusercontent.com/assets/20954551/21944947/f85f9c2a-d9d8-11e6-80a9-56ad65142278.png)
 
-Und vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche, Vergleich der aktuellen Luftaustauschrate mit den DIN-Anforderungen usw.
+... und vieles mehr, wie Effizienz- und DIN-Berechnungen, Stromverbräuche, Vergleich der aktuellen Luftaustauschrate mit den DIN-Anforderungen usw.
 
 Plugin und Widget sind keine kommerziellen Produkte, sondern ein Hobbyprojekt - Benutzung somit immer auf eigene Gefahr, es wird keine Gewährleistung übernommen!
 
@@ -49,21 +49,21 @@ Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU
 
 # Unterstützte KWL-Typen
 
-Zur Zeit werden folgende Anlagen unterstützt:
+Die folgenden Anlagen wurden erfolgreich getestet:
 
 * Helios EC x00 Pro („altes“ Modell vor 2014; getestet: EC300Pro)
 * Vallox xx SE (getestet: 90SE, 910SE, ValloPlus 510SE)
 
 Erkennbar sind die unterstützten Geräte an der Fernbedienung; diese sieht wie [hier abgebildet](https://shop.strato.de/WebRoot/Store11/Shops/219750/47C5/A3C6/79BF/8402/7A17/C0A8/28B9/AED0/KWL300Fernbedienung.jpg) aus.
 
-Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstützt werden, da diesen die notwendige Steuerelektronik, Sensorik und der RS485-Bus fehlen (erkennbar am 4-Stufen-Schalter, der die Lüftungsstufe über verschiedene Widerstandswerte regelt). Hier gibt es aber einige Bastelprojekte im Internet, um diese Geräte zumindest rudimentär an ein Bussystem (z.B. KNX) zu bringen.
+Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstützt werden, da diesen die notwendige Steuerelektronik, Sensorik und der RS485-Bus fehlen (erkennbar am 4-Stufen-Schalter, der die Lüftungsstufe über verschiedene Widerstandswerte regelt). Hier gibt es aber einige Bastelprojekte im Internet, um diese Geräte zumindest rudimentär über zusätzliche Elektronik am 0-10V-Eingang schalten zu können.
 
-Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache - ModBus TCP). Es gibt aber immer wieder Bestrebungen, ein extra Plugin für diese zu programmieren - bis jetzt ist aber leider noch keines fertig geworden.
+Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar weiterhin RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache). Es gibt immer wieder Bestrebungen, für diese ein extra Plugin auf Basis des hier vorliegenden Materials zu programmieren - bis jetzt ist aber leider noch keines der Projekte fertig geworden.
 
 # Kann ich das Plugin/Widget erweitern?
 
-smartHomeNG ist in der Programmiersprache Python geschrieben. Die smartVISU verwendet grundsätzlich erst einmal HTML, und im Hintergrund php (erweitert durch die Template-Engine TWIG) und jQuery.
-
 Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten der KWL natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren.
 
-Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der oben genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Änderungen ja auch für andere Nutzer interessant ...
+smartHomeNG ist in der Programmiersprache Python geschrieben. Die smartVISU verwendet HTML, php (erweitert durch die Template-Engine TWIG) und jQuery.
+
+Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Änderungen ja auch für andere Nutzer interessant ...
