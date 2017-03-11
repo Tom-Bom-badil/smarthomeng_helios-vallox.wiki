@@ -2,7 +2,7 @@
 
 Dies ist das sozusagen das "Hauptsystem", das vom Helios/Vallox Plugin um eine spezifische Schnittstelle zur KWL erweitert wird.
 
-Um Daten lesen und schreiben zu können, und um Drittsysteme wie z.B. KNX anzubinden, wird ein fertig installiertes und konfiguriertes SmartHomeNG benötigt (z.B. auf einem Raspberry Pi, einem NAS oder einem Intel NUC - [Details siehe Doku von SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki/Installation)).
+Um Daten lesen und schreiben zu können, und um Drittsysteme wie z.B. KNX anzubinden, wird ein fertig installiertes und konfiguriertes SmartHomeNG benötigt (z.B. auf einem Raspberry Pi, einem vorhandenen NAS oder einem Intel NUC - [Details siehe Doku von SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki/Installation)).
 
 SmartHomeNG ist Open Source Software, wird von einer aktiven Entwicklergemeinde gepflegt und kostet hauptsächlich zwei Dinge: Zeit und Willen zum Lernen. [Hier](https://github.com/smarthomeNG/smarthome/wiki) sind Quellcode, Anleitung und Dokumentation zu finden, [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py) das Supportforum der Entwicklergemeinde.
 
