@@ -21,7 +21,7 @@ Mit einem installierten und konfigurierten SmartHomeNG und der RS485-Schnittstel
 
 # smartVISU
 
-Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL auch bedienen möchte, benötigt die smartVISU. Für die smartVISU wurde eine KWL-spezifische Erweiterung („Widget“) geschrieben, die die Darstellung der Daten übernimmt.
+Wer die Daten zusätzlich in einem beliebigen Browser anzeigen und die KWL im Browser bedienen möchte, benötigt die smartVISU. Für die smartVISU wurde eine KWL-spezifische Erweiterung („Widget“) geschrieben, die die Darstellung der Daten übernimmt.
 
 In den meisten Fällen wird die Visu auf dem gleichen System wie SmartHomeNG installiert.
 
