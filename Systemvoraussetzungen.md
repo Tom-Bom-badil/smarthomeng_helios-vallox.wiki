@@ -10,7 +10,7 @@ SmartHomeNG ist Open Source Software, wird von einer aktiven Entwicklergemeinde 
  
 # RS485-Schnittstelle
 
-Um den Bus "anzapfen" zu können, wird eine RS485-Schnittstelle benötigt. In den meisten Fällen nimmt man dafür einen Seriell-zu-USB Adapter (ich selbst habe z.B. einen 2014 auf Amazon erstandenen „Digitus DA-70157“, aber auch jeder andere RS485-Adapter sollte seinen Dienst tun).
+Um den Bus "anzapfen" zu können, wird eine RS485-Schnittstelle benötigt. In den meisten Fällen nimmt man dafür einen Seriell-zu-USB Adapter (ich selbst habe z.B. einen 2014 auf Amazon erstandenen [„Digitus DA-70157“](https://www.amazon.de/Digitus-DA-70157-Seriell-Adapter-USB/dp/B007VZY4CW/ref=sr_1_1?ie=UTF8&qid=1489219049&sr=8-1&keywords=Digitus+DA+70157), aber jeder andere RS485-Adapter sollte ebenfalls seinen Dienst tun).
 
 Die Kommunikation über RS485 geschieht grundsätzlich über 2 Drähte; der Anschluß an den Klemmkasten ist z.B. [hier](http://www.tagol.de/blog/anschluss-raspberry-pi-kwl-helios-pro---rs485) beschrieben.
 
