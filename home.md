@@ -8,11 +8,6 @@ Weiterhin wird die Anbindung dieser Anlagen an Bussysteme wie z.B. KNX ermöglic
 
 Im Gegensatz zu den neueren Modellen dieser Hersteller gibt es für die hier unterstützten Geräte weder eine App noch ein Web-Interface; dafür sind sie nie gebaut worden.
 
-Das Projekt besteht aus 2 Teilen:
-
-* einer Erweiterung [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Schreiben von Daten („Plugin“),
-* einer Erweiterung für die [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).
-
 Welcher Browser zur Visualisierung der KWL verwendet wird, ist dabei egal; so kann z.B. auch ein iPad oder Android-Handy die KWL über WLAN steuern.
 
 Das folgende Bild zeigt einige der Statusanzeigen, die die Software im Einsatz liefert:
@@ -35,11 +30,16 @@ Plugin und Widget sind keine kommerziellen Produkte, sondern ein Hobbyprojekt - 
 
 # Wie funktioniert das?
 
+Das Projekt besteht aus 2 Teilen:
+
+* einer Erweiterung [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Schreiben von Daten („Plugin“),
+* einer Erweiterung für die [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).
+
 Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“.
 
-Das Plugin simuliert eine zusätzliche Fernbedienung und kann mittels vordefinierter Befehle KWL-Daten anfordern und senden. Die Daten werden in SmartHomeNG in sogenannten „Items“ (vergleichbar mit Variablen) gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen verwendet werden.
+Das Plugin simuliert eine zusätzliche Fernbedienung und kann mittels vordefinierter Befehle KWL-Daten anfordern und senden. Die Daten werden in SmartHomeNG in sogenannten „Items“ (vergleichbar mit Variablen) gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen und Speicherung in Datenbanken verwendet werden.
 
-Über eine Standard-Schnittstelle übergibt SmartHomeNG Daten an die smartVISU zur Anzeige.
+Über eine standardisierte Schnittstelle übergibt SmartHomeNG Daten an die smartVISU zur Anzeige.
 
 Diese wird um ein zusätzliches "Widget" (vordefinierter Code und Layout) erweitert. Somit lässt sich mit einer einzigen HTML-Zeile die komplette KWL-Visualisierung an beliebiger Stelle in Deine Visu integrieren.
 
