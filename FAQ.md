@@ -24,7 +24,7 @@ Gewonnene Energie + Verlorene Energie = zugeführte Energie<br/>(oder in anderen
 
 Soweit die Theorie.
 
-Die Praxis hat gezeigt, dass in den vom Plugin berechneten Zahlen durchaus Differenzen auftreten können. Es wird dabei nicht die geltende Physik außer Kraft gesetzt, sondern dem Prinzip '$hit in, $hit out' gefolgt (Toleranzen und Messungenauigkeiten). Die Ursachen dafür sind vielfältiger Natur, z.B.:
+Die Praxis hat gezeigt, dass in den vom Plugin berechneten Zahlen Differenzen auftreten können. Dabei wird nicht die geltende Physik außer Kraft gesetzt, sondern dem Prinzip '$hit in, $hit out' gefolgt (Toleranzen und Messungenauigkeiten). Die Ursachen dafür sind vielfältiger Natur, z.B.:
 
 * Toleranzen der Sensoren von jeweils ± 1°C,
 * Verfälschung durch Raumwärme um das Gerät herum,
