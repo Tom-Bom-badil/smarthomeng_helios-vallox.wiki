@@ -56,7 +56,7 @@ Die folgenden Anlagen wurden erfolgreich getestet:
 
 Erkennbar sind die unterstützten Geräte meist an [dieser Fernbedienung](https://shop.strato.de/WebRoot/Store11/Shops/219750/47C5/A3C6/79BF/8402/7A17/C0A8/28B9/AED0/KWL300Fernbedienung.jpg).
 
-Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstützt werden, da diesen die notwendige Steuerelektronik, Sensorik und der RS485-Bus fehlen (erkennbar am 4-Stufen-Schalter, der die Lüftungsstufe über verschiedene Widerstandswerte regelt). Hier gibt es aber einige Bastelprojekte im Internet, um diese Geräte zumindest rudimentär über zusätzliche Elektronik am 0-10V-Eingang schalten zu können.
+Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstützt werden, da diesen die notwendige Steuerelektronik, Sensorik und der RS485-Bus fehlen (erkennbar am 4-Stufen-Schalter, der die Lüftungsstufe über verschiedene Widerstandswerte regelt). Es gibt aber einige Bastelprojekte im Internet, um diese Geräte zumindest rudimentär über zusätzliche Elektronik am 0-10V-Eingang steuern zu können.
 
 Ebenfalls nicht unterstützt werden die W-Modelle von Helios ab 2014, da diese zwar weiterhin RS485 haben, aber ein völlig anderes Protokoll verwenden (sie „sprechen“ sozusagen eine andere Sprache). Es gibt immer wieder Bestrebungen, für diese ein extra Plugin auf Basis des hier vorliegenden Materials zu programmieren - bis jetzt ist aber leider noch keines der Projekte fertig geworden.
 
