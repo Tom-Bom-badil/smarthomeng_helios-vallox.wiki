@@ -14,10 +14,9 @@ Um den Bus "anzapfen" zu können, wird eine RS485-Schnittstelle benötigt. In de
 
 Die Kommunikation über RS485 geschieht grundsätzlich über 2 Drähte; der Anschluß an den Klemmkasten ist z.B. [hier](http://www.tagol.de/blog/anschluss-raspberry-pi-kwl-helios-pro---rs485) beschrieben.
 
-Mit einem fertig installierten und konfigurierten SmartHomeNG und der RS485-Schnittstelle können bereits Daten gelesen, geschrieben und an Drittsysteme wie z.B. KNX weitergegeben werden.
+Mit einem installierten und konfigurierten SmartHomeNG und der RS485-Schnittstelle können bereits Daten gelesen, geschrieben und an Drittsysteme wie z.B. KNX weitergegeben werden.
 
-> Nachtrag - RS485 über LAN<br/>
-> Mittlerweile wurde auch der erste RS485-LAN-Adapter getestet. Hierfür muss dann mittels des Befehls "socat" eine virtuelle Schnittstelle für smartHomeNG erstellt werden. Weitere Details dazu und die notwendigen Parameter für socat sind [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=1052802#post1052802) zu finden.<br/>
+> **Nachtrag - RS485 über LAN:** Mittlerweile wurde auch der erste RS485-LAN-Adapter getestet. Hierfür muss dann mittels des Befehls "socat" eine virtuelle Schnittstelle für smartHomeNG erstellt werden. Weitere Details dazu und die notwendigen Parameter für socat sind [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin?p=1052802#post1052802) zu finden.<br/><br/>
 > Ich persönlich finde diese Variante sehr praktisch - man benötigt keinen USB-Adapter mehr, der Raspberry Pi muss nicht direkt an der KWL verbaut sein (evtl. wird sogar ein 'extra' Pi für die KWL eingespart), und man bekommt seine Daten über das Netzwerk geliefert.
 
 # smartVISU
