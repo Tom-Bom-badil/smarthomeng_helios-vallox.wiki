@@ -35,7 +35,7 @@ Das Projekt besteht aus 2 Teilen:
 * einer Erweiterung [SmartHomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Schreiben von Daten („Plugin“),
 * einer Erweiterung für die [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).
 
-Die KWL ist mit ihrer Fernbedienung über ein RS485-Kabel verbunden. Dieses standardisierte 2-Draht-Bussystem wird „angezapft“.
+Die KWL ist mit ihrer vom Hersteller gelieferten Fernbedienung über ein RS485-Kabel verbunden und wird darüber gesteuert. Dieses standardisierte, serielle 2-Draht-Bussystem wird „angezapft“.
 
 Das Plugin simuliert eine zusätzliche Fernbedienung und kann mittels vordefinierter Befehle KWL-Daten anfordern und senden. Die Daten werden in SmartHomeNG in sogenannten „Items“ (vergleichbar mit Variablen) gespeichert und können jederzeit abgerufen, modifiziert, ausgewertet und für Berechnungen und Speicherung in Datenbanken verwendet werden.
 
@@ -51,10 +51,10 @@ Zusätzlich zur Auslieferung der HTML-Seiten an den Browser stellt die smartVISU
 
 Die folgenden Anlagen wurden erfolgreich getestet:
 
-* Helios EC x00 Pro („altes“ Modell vor 2014; getestet: EC300Pro)
+* Helios EC x00 Pro („altes“ Modell vor 2014; z.B. EC300Pro)
 * Vallox xx SE (getestet: 90SE, 910SE, ValloPlus 510SE)
 
-Erkennbar sind die unterstützten Geräte an der Fernbedienung; diese sieht wie [hier abgebildet](https://shop.strato.de/WebRoot/Store11/Shops/219750/47C5/A3C6/79BF/8402/7A17/C0A8/28B9/AED0/KWL300Fernbedienung.jpg) aus.
+Erkennbar sind die unterstützten Geräte meist an der Fernbedienung; diese sieht wie [hier abgebildet](https://shop.strato.de/WebRoot/Store11/Shops/219750/47C5/A3C6/79BF/8402/7A17/C0A8/28B9/AED0/KWL300Fernbedienung.jpg) aus.
 
 Die Helios Eco-Modelle (bzw. Vallox SC-Modelle) können leider nicht unterstützt werden, da diesen die notwendige Steuerelektronik, Sensorik und der RS485-Bus fehlen (erkennbar am 4-Stufen-Schalter, der die Lüftungsstufe über verschiedene Widerstandswerte regelt). Hier gibt es aber einige Bastelprojekte im Internet, um diese Geräte zumindest rudimentär über zusätzliche Elektronik am 0-10V-Eingang schalten zu können.
 
