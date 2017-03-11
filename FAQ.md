@@ -33,7 +33,7 @@ Die Praxis hat gezeigt, dass in den vom Plugin berechneten Zahlen Differenzen au
 * nicht 100% schließende Bypassklappe,
 * nicht 100% dichte Anlage (z.B. Deckel).
 
-Die für die Energiemengen verwendeten Formeln berücksichtigen weiterhin nicht den Effekt der Enthalpie der einzelnen Luftströme (vereinfacht gesagt: die zusätzliche Energie der Luftfeuchtigkeit). Es wird von trockener Luft an allen Meßpunkten bei einem Luftdruck auf Höhe des Meeresspiegels ausgegangen.
+Die für die Energiemengen verwendeten Formeln berücksichtigen weiterhin nicht den Effekt der Enthalpie der einzelnen Luftströme (vereinfacht gesagt: die Energie der Luftfeuchtigkeit). Es wird von trockener Luft an allen Meßpunkten bei einem Luftdruck auf Höhe des Meeresspiegels ausgegangen.
 
 Wer das etwas mehr in 'Physiksprech' lesen möchte:
 
