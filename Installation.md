@@ -81,13 +81,13 @@ Den Eintrag tty= auf die tatsächlich verwendete serielle Schnittstelle anpassen
 Bitte die folgenden Zeilen hinzufügen:
 
 ```python
-[fanspeed_uzsu_logic]
-    filename = helios_logics.py
-    watch_item = ventilation.fanspeed.fanspeed_uzsu
+fanspeed_uzsu_logic:
+    filename: helios_logics.py
+    watch_item: ventilation.uzsu.fanspeed_uzsu
 
-[booster_logic]
-    filename = helios_logics.py	
-    watch_item = ventilation.booster_mode.logics.switch
+booster_logic:
+    filename: helios_logics.py
+    watch_item: ventilation.booster_mode.logics.switch
 ```
 
 ## /usr/local/smarthome/items/helios.conf bearbeiten
